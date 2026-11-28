@@ -1,1 +1,3 @@
 vless://5195d9f5-450b-4e7a-a4e2-d39ce746fec7@shafterckbar.ticklitickli.ir:2087?type=ws&security=tls&path=/&sni=shafterckbar.ticklitickli.ir&fp=chrome#GB 🇬🇧 ┇ VLESS-WS-TLS - Jisc Services Limited ┇ 136.148.77.181
+vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws&security=none#GB 🇬🇧 ┇ VLESS-WS-NTLS - Jisc Services Limited ┇ 160.5.217.204
+vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69

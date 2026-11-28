@@ -1,1 +1,3 @@
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@8a2e72t.nl20.h1clayd.shop:443?type=tcp&security=reality&sni=8a2e72t.nl20.h1clayd.shop&fp=chrome&flow=xtls-rprx-vision&pbk=VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA&sid=8d0d0679f42ffd98#LT 🇱🇹 ┇ VLESS-TCP-RLT - Omer Faruk Demirci ┇ 195.206.235.188
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@195.206.235.202:443?type=tcp&security=reality#LT 🇱🇹 ┇ VLESS-TCP-RLT - Omer Faruk Demirci ┇ 195.206.235.202
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?type=tcp&security=reality#LT 🇱🇹 ┇ VLESS-TCP-RLT - Omer Faruk Demirci ┇ 195.206.235.232

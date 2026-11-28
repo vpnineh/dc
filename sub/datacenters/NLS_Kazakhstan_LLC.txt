@@ -1,0 +1,1 @@
+vless://a80acd3a-3df5-40b5-a54a-29bb18056115@38.180.206.44:48982?type=tcp&security=reality#KZ 🇰🇿 ┇ VLESS-TCP-RLT - NLS Kazakhstan LLC ┇ 38.180.206.44

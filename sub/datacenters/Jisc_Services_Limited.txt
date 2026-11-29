@@ -1,1 +1,0 @@
-vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws&security=false&path=/&fp=chrome#GB 🇬🇧 ┇ VLESS-WS-NTLS - Jisc Services Limited ┇ 160.5.217.204

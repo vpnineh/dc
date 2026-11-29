@@ -1,4 +1,2 @@
-vless://704dfa87-26d2-4535-acb9-348a71c453bb@v1.nimbaha13.ir:8880?type=ws&security=none&path=/dcfrtt#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 78.135.77.88
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:443?type=ws&security=none&path=/#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 188.132.174.62
+vless://1c942ed7-fef9-45c6-9873-91f93075185d@v1.nimbaha13.ir:8880?type=ws&security=none&path=/dcfrtt#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 78.135.77.88
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.14
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?type=ws&security=none&path=/websocket#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 188.132.174.62

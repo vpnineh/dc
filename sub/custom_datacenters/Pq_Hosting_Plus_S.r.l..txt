@@ -1,6 +1,5 @@
-vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?type=ws&security=none&path=/vless&sni=138.124.70.41#CH 🇨🇭 ┇ VLESS-WS-NTLS - Pq Hosting Plus S.r.l. ┇ 138.124.70.41
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?type=xhttp&security=reality&path=/0616f2d729aa&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d#CY 🇨🇾 ┇ VLESS-XHTTP-RLT - Pq Hosting Plus S.r.l. ┇ 45.88.162.165
-vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@nl26.umarketvpn.pro:8443?type=tcp&security=none#ES 🇪🇸 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 185.231.204.70
+vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?type=ws&security=false&path=/vless&fp=chrome#CH 🇨🇭 ┇ VLESS-WS-NTLS - Pq Hosting Plus S.r.l. ┇ 138.124.70.41
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28#CY 🇨🇾 ┇ VLESS-GRPC-RLT - Pq Hosting Plus S.r.l. ┇ 45.88.162.165
+vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?type=tcp&security=none#EE 🇪🇪 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 194.58.60.228
 vless://4a923161-156f-4914-8cac-762fb2433bfb@45.91.54.162:43000?type=tcp&security=reality&sni=45.91.54.162&fp=chrome&flow=xtls-rprx-vision&pbk=CG0mVPuvPcfZjplA21zehlqoDpGHihJBK8K_u1zfhgQ&sid=ee4ea980#GB 🇬🇧 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 45.91.54.162
-vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?type=tcp&security=tls&sni=171.22.183.167&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - Pq Hosting Plus S.r.l. ┇ 171.22.183.167
-vless://d73e3cdc-a80b-4e73-a11b-cc467d7a84f8@45.88.176.223:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 45.88.176.223
+vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?type=tcp&security=tls&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - Pq Hosting Plus S.r.l. ┇ 171.22.183.167

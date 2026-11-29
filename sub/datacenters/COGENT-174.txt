@@ -1,4 +1,4 @@
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&security=false&path=/platform128&fp=chrome#US 🇺🇸 ┇ VLESS-WS-NTLS - COGENT-174 ┇ 149.104.94.148
 vmess://eyJ2IjoiMiIsInBzIjoiVVMgXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBDT0dFTlQtMTc0IFx1MjUwNyAzOC4yNDQuNTEuODIiLCJhZGQiOiJ3MTIubHVvbGkuZGUiLCJwb3J0Ijo0NDMsImlkIjoiNDJhOTk2NDQtYjkwYi0zNjI3LTg4MDktYTJkNmM0MDc4YjU5IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJob3N0IjoidzEyLmx1b2xpLmRlIiwicGF0aCI6Ii92MndzIiwidGxzIjoidGxzIiwic25pIjoidzEyLmx1b2xpLmRlIn0
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&security=none&path=/platform128#US 🇺🇸 ┇ VLESS-WS-NTLS - COGENT-174 ┇ 149.104.94.148
-vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@suqmci.deev-guard.ir:3036?type=tcp&security=none#VE 🇻🇪 ┇ VLESS-TCP-NTLS - COGENT-174 ┇ 38.17.65.129
 vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@sur.deev-guard.ir:5444?type=tcp&security=none#VE 🇻🇪 ┇ VLESS-TCP-NTLS - COGENT-174 ┇ 38.17.65.129
+vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@suqmci.deev-guard.ir:3036?type=tcp&security=none#VE 🇻🇪 ┇ VLESS-TCP-NTLS - COGENT-174 ┇ 38.17.65.129

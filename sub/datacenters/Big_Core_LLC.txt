@@ -1,0 +1,1 @@
+vless://29187105-4fb1-4586-b3d0-a136859afcc9@gold3.ertebatgoostar.ir:8443?type=tcp&security=tls&sni=gold3.ertebatgoostar.ir&fp=chrome&flow=xtls-rprx-vision#TR 🇹🇷 ┇ VLESS-TCP-TLS - Big Core LLC ┇ 185.226.94.207

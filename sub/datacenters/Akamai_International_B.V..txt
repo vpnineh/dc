@@ -1,3 +1,3 @@
-vless://58d2fb1c-7ae2-42c8-8c0d-a393603ebc9f@wwww.qarvian.ir:443?type=ws&security=tls&sni=cdn.akamai.steamstatic.com#US 🇺🇸 ┇ VLESS-WS-TLS - Akamai International B.V. ┇ 146.75.57.111
-vless://4297a084-c58a-4c4c-999d-73f3af8bb32c@ipfast.kingmna.com:443?type=ws&security=tls&path=/&sni=cdn.akamai.steamstatic.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - Akamai International B.V. ┇ 140.248.190.41
+vless://97e0ea78-67ae-4984-8a14-a7d1a51e58de@wwww.qarvian.ir:443?type=ws&security=tls&sni=cdn.akamai.steamstatic.com#US 🇺🇸 ┇ VLESS-WS-TLS - Akamai International B.V. ┇ 146.75.57.111
+vless://8e626387-6fc8-4d3c-9877-dc1fbaf2bc68@ipfast.kingmna.com:443?type=ws&security=tls&path=/&sni=cdn.akamai.steamstatic.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - Akamai International B.V. ┇ 199.232.130.243
 vmess://eyJ2IjoiMiIsInBzIjoiVVMgXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBBa2FtYWkgSW50ZXJuYXRpb25hbCBCLlYuIFx1MjUwNyAyMy4xMS4zMi4xNTkiLCJhZGQiOiJjYWNlcnRzLmRpZ2ljZXJ0LmNvbSIsInBvcnQiOjQ0MywiaWQiOiI0NjEyNjE4Yy0yNGNkLTQzNzktOTkyNC1jZmRmM2Q2MWZhNWEiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMifQ

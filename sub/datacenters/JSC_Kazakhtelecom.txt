@@ -1,0 +1,1 @@
+vless://5ee21f73-1ff0-4fa0-b286-ec55a66ea7ae@kz.moordox.com:443?type=tcp&security=reality&sni=kz.moordox.com&fp=chrome&flow=xtls-rprx-vision&pbk=Q9clNkTJFr_0gAjS5KoCl-IiKKtnzptSeVaGfhyi5Ek&sid=38bfe19858b533a4#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 37.151.89.53

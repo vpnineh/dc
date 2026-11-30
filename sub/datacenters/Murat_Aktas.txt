@@ -1,3 +1,2 @@
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?type=ws&security=none&path=/websocket#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 188.132.174.62
 vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:443?type=ws&security=none&path=/#TR 🇹🇷 ┇ VLESS-WS-NTLS - Murat Aktas ┇ 188.132.174.62
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.14

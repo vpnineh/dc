@@ -1,2 +1,0 @@
-vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:9443?type=tcp&security=reality&sni=n3.fernstatic.com&flow=xtls-rprx-vision&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&sid=bc7b676b8ed7b300#US 🇺🇸 ┇ VLESS-TCP-RLT - WINDSTREAM ┇ 31.59.117.196
-vless://ad295072-0049-4981-a9aa-6314c43e87e5@n3.fernstatic.com:443?type=xhttp&security=reality&path=/&sni=n3.fernstatic.com&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&sid=bc7b676b8ed7b300#US 🇺🇸 ┇ VLESS-XHTTP-RLT - WINDSTREAM ┇ 31.59.117.196

@@ -1,3 +1,2 @@
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28#RU 🇷🇺 ┇ VLESS-GRPC-RLT - JSC Selectel ┇ 45.133.149.214
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls#RU 🇷🇺 ┇ VLESS-TCP-TLS - JSC Selectel ┇ 81.163.22.114
 vless://9a591702-24c7-4abf-9f14-ac59438a64e6@176.114.95.249:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - JSC Selectel ┇ 176.114.95.249
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@4935e4t.de25.h1clayd.click:443?type=tcp&security=reality&sni=4935e4t.de25.h1clayd.click&fp=qq&flow=xtls-rprx-vision&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC Selectel ┇ 45.133.149.211

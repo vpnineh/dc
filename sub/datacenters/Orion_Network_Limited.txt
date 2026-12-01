@@ -1,1 +1,2 @@
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.148.90:443?type=tcp&security=reality#NE 🇳🇪 ┇ VLESS-TCP-RLT - Orion Network Limited ┇ 196.196.148.90
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.149.18:443?type=tcp&security=reality#NG 🇳🇬 ┇ VLESS-TCP-RLT - Orion Network Limited ┇ 196.196.149.18

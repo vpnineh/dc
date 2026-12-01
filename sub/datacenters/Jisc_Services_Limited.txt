@@ -1,0 +1,2 @@
+vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.70
+vless://7dff1be7-b930-0001-a8ad-dc7850168215@136.148.83.69:443?type=tcp&security=tls&sni=szqbx-ru-77dc.my-fade.cloud&fp=chrome#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69

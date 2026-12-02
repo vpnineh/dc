@@ -1,2 +1,3 @@
+vless://403eb770-0355-4406-be4a-4f73ffc83b71@45.8.98.88:443?type=tcp&security=reality#KZ 🇰🇿 ┇ VLESS-TCP-RLT - Jsc timeweb ┇ 45.8.98.88
+vless://d53f2585-e68d-4832-81c1-c1c0cfc5314f@89.169.1.183:8443?type=tcp&security=reality#RU 🇷🇺 ┇ VLESS-TCP-RLT - Jsc timeweb ┇ 89.169.1.183
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?type=grpc&security=tls&sni=xssite.webredirect.org&fp=chrome#RU 🇷🇺 ┇ VLESS-GRPC-TLS - Jsc timeweb ┇ 147.45.175.81
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?type=ws&security=tls&path=/&sni=baza221.wba-pn.ru&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Jsc timeweb ┇ 5.23.53.44

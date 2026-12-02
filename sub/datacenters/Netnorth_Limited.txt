@@ -1,0 +1,1 @@
+vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@folio.basterdym.asia:443?type=xhttp&security=tls&path=/api/library/&sni=folio.basterdym.asia&fp=chrome#GB 🇬🇧 ┇ VLESS-XHTTP-TLS - Netnorth Limited ┇ 82.148.242.107

@@ -1,2 +1,2 @@
-vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.191:443?type=grpc&security=tls&sni=45.145.56.78&fp=firefox#SC 🇸🇨 ┇ VLESS-GRPC-TLS - Psb Hosting Ltd ┇ 45.145.56.191
 vless://c5694dc5-39fd-4a92-8430-3837baa522a3@gesmankos.sadiepinki.com:443?type=tcp&security=reality&fp=chrome&flow=xtls-rprx-vision&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&sid=4fa44664f6a566d3#SC 🇸🇨 ┇ VLESS-TCP-RLT - Psb Hosting Ltd ┇ 45.95.96.212
+vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.191:443?type=grpc&security=tls&sni=45.145.56.78&fp=chrome#SC 🇸🇨 ┇ VLESS-GRPC-TLS - Psb Hosting Ltd ┇ 45.145.56.191

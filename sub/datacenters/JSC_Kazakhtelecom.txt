@@ -1,1 +1,3 @@
-vless://5ee21f73-1ff0-4fa0-b286-ec55a66ea7ae@kz.moordox.com:443?type=tcp&security=reality&sni=kz.moordox.com&fp=chrome&flow=xtls-rprx-vision&pbk=Q9clNkTJFr_0gAjS5KoCl-IiKKtnzptSeVaGfhyi5Ek&sid=38bfe19858b533a4#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 37.151.89.52
+vless://ac073542-8abe-4126-b391-e355055d6c8a@95.57.50.158:443?type=tcp&security=reality&sni=kz2.sky-vault.top&fp=chrome&flow=xtls-rprx-vision&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.57.50.158
+vless://63d90679-8c8d-4e13-9687-c544127b7db3@95.57.50.157:443?type=tcp&security=reality#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.57.50.157
+vless://5ee21f73-1ff0-4fa0-b286-ec55a66ea7ae@kz.moordox.com:443?type=tcp&security=reality&sni=kz.moordox.com&fp=chrome&flow=xtls-rprx-vision&pbk=Q9clNkTJFr_0gAjS5KoCl-IiKKtnzptSeVaGfhyi5Ek&sid=38bfe19858b533a4#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 37.151.89.53

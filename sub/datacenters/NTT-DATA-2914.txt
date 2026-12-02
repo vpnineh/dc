@@ -1,2 +1,1 @@
 vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - NTT-DATA-2914 ┇ 31.57.24.177
-vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@sur.deev-guard.ir:5444?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - NTT-DATA-2914 ┇ 130.94.76.119

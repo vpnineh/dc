@@ -1,1 +1,2 @@
+vless://d3a0084b-d5b8-46c6-a0ac-b5ae66193e71@147.45.61.42:7062?type=tcp&security=reality#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC RTComm.RU ┇ 147.45.61.42
 vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?type=tcp&security=reality#RU 🇷🇺 ┇ VLESS-TCP-RLT - JSC RTComm.RU ┇ 147.45.61.144

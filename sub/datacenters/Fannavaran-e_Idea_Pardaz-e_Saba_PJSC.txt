@@ -1,1 +1,0 @@
-vless://064bc3c3-b366-4007-b9d3-13faed2dda58@176.117.107.91:443?type=tcp&security=reality&sni=www.filimo.com&fp=chrome&pbk=QqCnWBom6-2scHYTXSqTZuTZT2dNCF4sS6ACtpLELyg&sid=4ef43ed6011f450c#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fannavaran-e Idea Pardaz-e Saba PJSC ┇ 176.117.107.91

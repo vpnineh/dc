@@ -1,3 +1,2 @@
-vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69
-vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?type=ws&security=tls&path=/vless-ws&sni=onecloudstream.com&fp=chrome#GB 🇬🇧 ┇ VLESS-WS-TLS - Jisc Services Limited ┇ 144.31.174.2
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.71
+vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.69

@@ -1,1 +1,0 @@
-vless://5926b943-4538-4354-9eb6-716d5cae1aca@rehale.karzino-connected.com:8502?type=tcp&security=tls&sni=rehale.karzino-connected.com&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - KTO OOO ┇ 188.130.233.144

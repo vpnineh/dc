@@ -1,0 +1,1 @@
+vless://5f06d628-56ac-49d0-ad60-99f185796a19@45.154.96.24:443?type=tcp&security=none#BE 🇧🇪 ┇ VLESS-TCP-NTLS - Dyjix SAS ┇ 45.154.96.24

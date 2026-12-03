@@ -1,8 +1,0 @@
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31206?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31203?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31204?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://21aa0a89-7d20-4960-81ea-273650463b09@sevira.helpower.ir:31205?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31201?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31202?type=tcp&security=none#CY 🇨🇾 ┇ VLESS-TCP-NTLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://c9502a43-d870-459d-aea3-3f245f06157f@sevira.helpower.ir:31212?type=xhttp&security=tls&path=/spx&sni=sevira.helpower.ir&fp=chrome#CY 🇨🇾 ┇ VLESS-XHTTP-TLS - Dgn Teknoloji A.s. ┇ 185.71.219.200
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.93:443?type=tcp&security=reality#TR 🇹🇷 ┇ VLESS-TCP-RLT - Dgn Teknoloji A.s. ┇ 185.141.34.93

@@ -1,2 +1,2 @@
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?type=ws&security=none&path=/#RU 🇷🇺 ┇ VLESS-WS-NTLS - Jsc timeweb ┇ 5.23.53.44
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?type=grpc&security=tls&path=grpc-ru&sni=xssite.webredirect.org&fp=chrome#RU 🇷🇺 ┇ VLESS-GRPC-TLS - Jsc timeweb ┇ 147.45.175.81
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?type=tcp&security=none&path=/#Farah_VPN-44#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Jsc timeweb ┇ 5.23.53.44
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?type=grpc&security=tls&sni=xssite.webredirect.org&fp=random#RU 🇷🇺 ┇ VLESS-GRPC-TLS - Jsc timeweb ┇ 147.45.175.81

@@ -1,3 +1,1 @@
-vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:5349?type=tcp&security=none&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-NTLS - Papadakis IT ┇ 204.11.2.50
 vless://555bd59a-07db-4f19-868a-6f514d06947f@turkey.nyanners.ir:2032?type=ws&security=none&path=/audio#DE 🇩🇪 ┇ VLESS-WS-NTLS - Papadakis IT ┇ 204.11.2.152
-vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:4423?type=ws&security=none&path=/&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-WS-NTLS - Papadakis IT ┇ 204.11.2.50

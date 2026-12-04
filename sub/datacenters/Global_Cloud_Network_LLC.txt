@@ -1,3 +1,2 @@
-vless://95a608b6-bff1-4e10-bb61-0a39f221bb7d@randomquaint.net:2053?type=xhttp&security=tls&path=/api/v1/upload&sni=randomquaint.net&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.246.179
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Global Cloud Network LLC ┇ 78.159.240.11
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Global Cloud Network LLC ┇ 78.159.246.83
+vless://95a608b6-bff1-4e10-bb61-0a39f221bb7d@randomquaint.net:2053?type=xhttp&security=tls&path=/api/v1/upload&sni=randomquaint.net&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Global Cloud Network LLC ┇ 78.159.246.179

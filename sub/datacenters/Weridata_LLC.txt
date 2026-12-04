@@ -1,1 +1,0 @@
-vless://295c769e-d485-444e-90ff-b73dcae1aed9@sable35.fars-remen.ir:18799?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - Weridata LLC ┇ 31.57.225.107

@@ -1,1 +1,0 @@
-vless://8fe5187b-f767-47ea-889e-946268b993f1@ne2.zovpn.pro:443?type=tcp&security=none#CH 🇨🇭 ┇ VLESS-TCP-NTLS - Host Telecom Ltd ┇ 138.124.79.67

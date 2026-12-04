@@ -1,1 +1,2 @@
 vless://c5694dc5-39fd-4a92-8430-3837baa522a3@gesmankos.sadiepinki.com:443?type=tcp&security=reality&fp=chrome&flow=xtls-rprx-vision&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&sid=4fa44664f6a566d3#SC 🇸🇨 ┇ VLESS-TCP-RLT - Psb Hosting Ltd ┇ 45.95.96.212
+vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?type=tcp&security=none#SC 🇸🇨 ┇ VLESS-TCP-NTLS - Psb Hosting Ltd ┇ 45.145.56.134

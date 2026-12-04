@@ -1,5 +1,4 @@
 vmess://eyJ2IjoiMiIsInBzIjoiQUwgXHVkODNjXHVkZGU2XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gUHEgSG9zdGluZyBQbHVzIFMuci5sLiBcdTI1MDcgNDUuMTUuMTcwLjIzNyIsImFkZCI6IjQ1LjE1LjE3MC4yMzciLCJwb3J0Ijo4MCwiaWQiOiI4MjBkNGI0Zi0zMzU3LTRkYzctOTM4MS02ZTVmZDUyYjVmMzkiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiItLS0iLCJwYXRoIjoiL3ZtZXNzLyJ9
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@45.15.178.226:443?type=grpc&security=tls&sni=45.15.178.226&fp=chrome#BA 🇧🇦 ┇ VLESS-GRPC-TLS - Pq Hosting Plus S.r.l. ┇ 45.15.178.226
-vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?type=ws&security=none&path=/vless&sni=138.124.70.41#CH 🇨🇭 ┇ VLESS-WS-NTLS - Pq Hosting Plus S.r.l. ┇ 138.124.70.41
+vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?type=ws&security=false&path=/vless&fp=chrome#CH 🇨🇭 ┇ VLESS-WS-NTLS - Pq Hosting Plus S.r.l. ┇ 138.124.70.41
 vless://97daeafa-0744-38a0-9441-74d6cdb63e80@138.124.37.196:443?type=tcp&security=reality#CH 🇨🇭 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 138.124.37.196
-vless://6f635af1-b314-4390-8d78-a4ab08311641@pl001.yandexdisc.xyz:443?type=tcp&security=reality&sni=pl001.yandexdisc.xyz&fp=chrome&flow=xtls-rprx-vision&pbk=q9qapixm0GnsSMSJ5LfT6Wb-VCoEVE1oOAoDAD0Ej2I#MD 🇲🇩 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 45.142.212.158
+vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@45.92.143.1:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 45.92.143.1

@@ -1,0 +1,1 @@
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@waw.projectcube.tech:8443?type=grpc&security=reality&sni=waw.projectcube.tech&fp=chrome&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#LT 🇱🇹 ┇ VLESS-GRPC-RLT - Dedik Services Limited ┇ 193.111.117.188

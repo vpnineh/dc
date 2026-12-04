@@ -1,1 +1,2 @@
+vless://008b075f-7e6a-4671-ba93-37a6659d4be3@smart-api01.burevestnik.io:443?type=tcp&security=reality&sni=smart-api01.burevestnik.io&fp=chrome&flow=xtls-rprx-vision&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ#RU 🇷🇺 ┇ VLESS-TCP-RLT - Xeon LLC ┇ 82.202.177.107
 vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?type=tcp&security=reality#RU 🇷🇺 ┇ VLESS-TCP-RLT - Xeon LLC ┇ 82.202.182.12

@@ -1,4 +1,2 @@
-vless://74ed8b25-5ff1-40bf-bcd7-3db03be19f53@31.220.86.213:443?type=tcp&security=none#DE 🇩🇪 ┇ VLESS-TCP-NTLS - Contabo GmbH ┇ 31.220.86.213
 vless://179b1898-1662-4085-907c-8717de536f2b@xray-vless-179b-farham4377.xhostd.app:443?type=ws&security=tls&path=/vless&sni=xray-vless-179b-farham4377.xhostd.app&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Contabo GmbH ┇ 194.163.138.137
-vless://af348651-1624-4710-b55f-0307a22d891f@213.136.92.67:443?type=tcp&security=reality#FR 🇫🇷 ┇ VLESS-TCP-RLT - Contabo GmbH ┇ 213.136.92.67
 vless://d334f75a-7106-4a46-a905-9ce995f72f67@bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io:443?type=ws&security=tls&path=/jx-a787yzm60v98v7?ed=2560&fp=chrome#GB 🇬🇧 ┇ VLESS-WS-TLS - Contabo GmbH ┇ 94.72.100.12

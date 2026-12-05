@@ -1,1 +1,2 @@
+vless://a66b77b6-b8dd-46f4-a652-78cdeaa4e73e@216.86.71.49:48820?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - PROVIDENET ┇ 216.86.71.49
 vless://a0e3bb7e-2cdb-4a55-98e4-4cc3d5d5c78e@216.86.71.85:8080?type=tcp&security=none&path=/#US 🇺🇸 ┇ VLESS-TCP-NTLS - PROVIDENET ┇ 216.86.71.85

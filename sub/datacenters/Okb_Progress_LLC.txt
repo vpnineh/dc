@@ -1,2 +1,2 @@
+vless://ffc679d5-0e8a-4acd-ae5c-e87217be7951@r52eed005a3085a38.valzema.ir:2096?type=tcp&security=tls&sni=r9b98f8977dfbeb5.valzema.ir&fp=chrome#UA 🇺🇦 ┇ VLESS-TCP-TLS - Okb Progress LLC ┇ 91.196.161.142
 vless://93e81c90-4691-47b0-85d1-1f04706f0da3@r52eed005a3085a38.valzema.ir:2086?type=tcp&security=none&flow=xtls-rprx-vision#UA 🇺🇦 ┇ VLESS-TCP-NTLS - Okb Progress LLC ┇ 91.196.161.142
-vless://93e81c90-4691-47b0-85d1-1f04706f0da3@re9c151c06c2b6380.valzema.ir:2096?type=tcp&security=tls&sni=r9b98f8977dfbeb5.valzema.ir&fp=chrome#UA 🇺🇦 ┇ VLESS-TCP-TLS - Okb Progress LLC ┇ 94.249.189.166

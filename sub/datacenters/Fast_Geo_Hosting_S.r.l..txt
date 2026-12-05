@@ -1,0 +1,1 @@
+vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?type=tcp&security=reality#MT 🇲🇹 ┇ VLESS-TCP-RLT - Fast Geo Hosting S.r.l. ┇ 5.180.27.134

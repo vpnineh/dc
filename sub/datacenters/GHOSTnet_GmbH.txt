@@ -1,1 +1,1 @@
-vless://93e81c90-4691-47b0-85d1-1f04706f0da3@re9c151c06c2b6380.valzema.ir:2086?type=tcp&security=none&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-NTLS - GHOSTnet GmbH ┇ 94.249.189.166
+vless://ffc679d5-0e8a-4acd-ae5c-e87217be7951@re9c151c06c2b6380.valzema.ir:2086?type=tcp&security=none&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-NTLS - GHOSTnet GmbH ┇ 94.249.189.166

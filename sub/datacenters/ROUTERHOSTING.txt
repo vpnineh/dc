@@ -1,1 +1,2 @@
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.132.107:35546?type=tcp&security=none#NL 🇳🇱 ┇ VLESS-TCP-NTLS - ROUTERHOSTING ┇ 104.194.132.107
 vless://3c4aa500-e3ae-4778-837b-f02dfea8c85f@us2.qik-fin.uk:443?type=xhttp&security=tls&path=/static/js/chunk&sni=us2.qik-fin.uk&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - ROUTERHOSTING ┇ 172.86.86.21

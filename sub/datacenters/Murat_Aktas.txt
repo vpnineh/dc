@@ -1,2 +1,2 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?type=tcp&security=false&path=/&fp=chrome#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.237
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.237
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.14

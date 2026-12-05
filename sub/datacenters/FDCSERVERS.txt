@@ -1,0 +1,1 @@
+vless://805fe539-33fb-428d-8290-548730a8a41e@api.mediasvyaz.cc:443?type=tcp&security=reality&sni=api.mediasvyaz.cc&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 50.7.154.86

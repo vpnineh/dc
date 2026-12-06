@@ -1,2 +1,3 @@
 vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 89.208.113.16
+vless://c72b9dcb-019f-4f5f-a5ec-ec449e271ef5@login-5.zanarod.pro:443?type=tcp&security=reality&sni=login-5.zanarod.pro&fp=chrome&flow=xtls-rprx-vision&pbk=UPNP-HfohtZYQ35VRxembJlIvHs4JAbzHjqQiYlzExE&sid=ddbb19627e2b8271#NL 🇳🇱 ┇ VLESS-TCP-RLT - Aeza International Ltd ┇ 95.181.175.113
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?type=tcp&security=reality&sni=latvia-1.shared-download.vip&fp=chrome&flow=xtls-rprx-vision&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&sid=6ba85179e30d4fc2#SE 🇸🇪 ┇ VLESS-TCP-RLT - Aeza International Ltd ┇ 150.241.75.79

@@ -1,1 +1,0 @@
-vless://9c7ae04b-2e5b-498f-8ed9-2752ad68295f@htf6m.save-node.com:443?type=ws&security=tls&path=/api/se1k2rfxlsuer3ry4u6e84kl8rqp721p&sni=htf6m.save-node.com&fp=hellofirefox_120#DE 🇩🇪 ┇ VLESS-WS-TLS - TRAVCHIS ┇ 88.216.182.69

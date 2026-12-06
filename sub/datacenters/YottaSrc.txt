@@ -1,2 +1,1 @@
-vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - YottaSrc ┇ 45.92.219.24
-vless://7bb11f73-ea48-499f-b88c-7bd0258ea7b1@tr.subscriptionservice.ir:1000?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - YottaSrc ┇ 45.92.219.24
+vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFlvdHRhU3JjIFx1MjUwNyA0NS4xMy4yMjYuMTEzIiwiYWRkIjoibWFoZGl0c3QzLmdvYWxpci5jby51ayIsInBvcnQiOjIwNTMsImlkIjoiNzlmZDc1YjQtZDRlYS00NGZmLWFjOTMtOTg4Yzk1ZTQ0YTdmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ

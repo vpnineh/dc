@@ -1,0 +1,1 @@
+vless://910cc7cb-4255-432b-80c3-873e610ac73c@plato.ninonakano.info:443?type=tcp&security=reality&sni=plato.ninonakano.info&fp=chrome&flow=xtls-rprx-vision&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413#RU 🇷🇺 ┇ VLESS-TCP-RLT - Beget LLC ┇ 45.141.76.216

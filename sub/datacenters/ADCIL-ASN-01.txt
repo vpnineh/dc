@@ -1,4 +1,5 @@
 vless://565e9888-fa9e-4c13-9fc4-cb6ae8893a9c@barn-jetty.koivupiirros.net:443?type=tcp&security=reality&sni=barn-jetty.koivupiirros.net&flow=xtls-rprx-vision&pbk=HjstheApR8mjk3d1bseY4_B1mE1qjbgI8GbNj4sg6EE&sid=baf60f71ee0350ef#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.90.229
-vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?type=tcp&security=none&path=/vless-ws?ed#US 🇺🇸 ┇ VLESS-TCP-NTLS - ADCIL-ASN-01 ┇ 144.31.174.2
 vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@cf.0sm.com:443?type=ws&security=tls&path=/cf63446e-vl&sni=vps.181110.xyz&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - ADCIL-ASN-01 ┇ 172.67.187.145
+vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?type=tcp&security=none&path=/vless-ws?ed#US 🇺🇸 ┇ VLESS-TCP-NTLS - ADCIL-ASN-01 ┇ 144.31.174.2
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@dan.appict.vip:3443?type=tcp&security=reality&sni=dan.appict.vip&fp=chrome&flow=xtls-rprx-vision&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&sid=419f18419de495ed#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.242.217
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?type=tcp&security=reality&sni=by1.nfnpx.online&fp=chrome&flow=xtls-rprx-vision&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&sid=9169314a19131b2f#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.131.15

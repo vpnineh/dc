@@ -1,1 +1,3 @@
 vmess://eyJ2IjoiMiIsInBzIjoiSlAgXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSB4VG9tIEphcGFuIENvcnBvcmF0aW9uIFx1MjUwNyAxNDcuNzguMjQ0LjciLCJhZGQiOiIxNDcuNzguMjQ0LjciLCJwb3J0Ijo0NDMsImlkIjoiYzI5MDdhOWEtNTAyNC00MWZkLWJlM2MtMzA4ODU1ODVlM2VmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvIiwidGxzIjoidGxzIn0
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@185.200.66.193:443?type=tcp&security=none&path=/tyxyws#JP 🇯🇵 ┇ VLESS-TCP-NTLS - xTom Japan Corporation ┇ 185.200.66.193
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@62.106.70.68:443?type=tcp&security=none&path=/tyxyws#JP 🇯🇵 ┇ VLESS-TCP-NTLS - xTom Japan Corporation ┇ 62.106.70.68

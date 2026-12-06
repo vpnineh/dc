@@ -1,1 +1,2 @@
-vless://805fe539-33fb-428d-8290-548730a8a41e@api.mediasvyaz.cc:443?type=tcp&security=reality&sni=api.mediasvyaz.cc&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 50.7.154.86
+vless://706f7c19-a6b4-4fd4-8666-6cc74b6a21f0@nl20.yndx-game.com:443?type=tcp&security=tls&sni=nl20.yndx-game.com&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - FDCSERVERS ┇ 50.7.176.86
+vless://805fe539-33fb-428d-8290-548730a8a41e@api.mediasvyaz.cc:443?type=tcp&security=reality&sni=api.mediasvyaz.cc&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 50.7.154.82

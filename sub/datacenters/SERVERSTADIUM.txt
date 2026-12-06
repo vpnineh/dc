@@ -1,1 +1,1 @@
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@e60764t.pl2.safetunn.shop:443?type=tcp&security=reality&sni=e60764t.pl2.safetunn.shop&fp=chrome&pbk=PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU&sid=e28362d4f89cc20d#US 🇺🇸 ┇ VLESS-TCP-RLT - SERVERSTADIUM ┇ 185.255.115.66
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?type=tcp&security=reality&sni=55661dt.nl9.hopnode.icu&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173#US 🇺🇸 ┇ VLESS-TCP-RLT - SERVERSTADIUM ┇ 185.255.115.112

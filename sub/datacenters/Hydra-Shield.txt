@@ -1,2 +1,3 @@
+vless://148f88dc-dcba-d224-6d5f-475f50f9294d@demsn.welnax.ir:9443?type=tcp&security=tls&sni=demsn.welnax.ir&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-TLS - Hydra-Shield ┇ 45.134.38.232
 vless://2a80b67e-0875-462d-88d5-4ce6ade9776f@nl02.iddns.ir:587?type=tcp&security=none#DE 🇩🇪 ┇ VLESS-TCP-NTLS - Hydra-Shield ┇ 45.134.38.150
-vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?type=tcp&security=tls&sni=demsn.welnax.ir&fp=chrome&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-TLS - Hydra-Shield ┇ 45.134.38.232
+vless://cc05513b-39fb-2d7c-4adb-9235906eedb8@demsn.welnax.ir:2087?type=xhttp&security=tls&path=/945746c7d0&sni=demsn.welnax.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-XHTTP-TLS - Hydra-Shield ┇ 45.134.38.232

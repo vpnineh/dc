@@ -1,0 +1,1 @@
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@6d3546t.us15.safetunn.shop:443?type=grpc&security=reality&sni=6d3546t.us15.safetunn.shop&fp=chrome&pbk=nbm7rRgzblmF7xJyGKx45V2yvADXgMZhIxxus-P1nS0&sid=b6dc53ec6a889fa6#US 🇺🇸 ┇ VLESS-GRPC-RLT - IS-AS-1 ┇ 216.219.92.167

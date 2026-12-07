@@ -1,1 +1,0 @@
-vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?type=tcp&security=reality&sni=217.69.167.78&fp=chrome&flow=xtls-rprx-vision&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40#DE 🇩🇪 ┇ VLESS-TCP-RLT - Luca Heidemann ┇ 217.69.167.78

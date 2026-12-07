@@ -1,2 +1,0 @@
-vless://5d979ff6-7abd-4381-bb6b-b793a49e8db5@de-1-tun-2.healingfluence.org:443?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Peyman Ertebatat Pouya Company (Ltd) ┇ 46.38.146.177
-vless://5d979ff6-7abd-4381-bb6b-b793a49e8db5@at-1-tunb.hachamanash.com:443?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Peyman Ertebatat Pouya Company (Ltd) ┇ 46.38.146.180

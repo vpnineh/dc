@@ -1,3 +1,1 @@
-vless://a8e3155b-ceb1-4fcb-bc0c-2e77ec005401@88.216.220.88:443?type=tcp&security=none#DE 🇩🇪 ┇ VLESS-TCP-NTLS - UAB Cherry Servers ┇ 88.216.220.88
-vless://a8e3155b-ceb1-4fcb-bc0c-2e77ec005401@api.noneok.com:443?type=grpc&security=reality&sni=api.noneok.com&pbk=S8O8R938N960cpQfIIDXsJTxeGAkbVv6PlIqP0-d30w&sid=1ea59febb8d4fc8e#DE 🇩🇪 ┇ VLESS-GRPC-RLT - UAB Cherry Servers ┇ 88.216.220.87
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?type=tcp&security=reality&sni=lt.glassgrove.cloud&flow=xtls-rprx-vision&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#LT 🇱🇹 ┇ VLESS-TCP-RLT - UAB Cherry Servers ┇ 5.199.171.198
+vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?type=tcp&security=reality&sni=lt.glassgrove.cloud&flow=xtls-rprx-vision&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#LT 🇱🇹 ┇ VLESS-TCP-RLT - UAB Cherry Servers ┇ 5.199.171.194

@@ -1,1 +1,1 @@
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@3e043ex.de40.hopnode.icu:443?type=xhttp&security=reality&path=/9af41b71538f&sni=3e043ex.de40.hopnode.icu&fp=chrome&pbk=AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk&sid=8c69d2534718cd95#EE 🇪🇪 ┇ VLESS-XHTTP-RLT - HZ Hosting Ltd ┇ 185.174.135.202
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?type=tcp&security=reality&path=/&sni=c3c488t.de27.hopnode.icu&fp=chrome&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861#EE 🇪🇪 ┇ VLESS-TCP-RLT - HZ Hosting Ltd ┇ 89.150.40.253

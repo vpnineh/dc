@@ -1,1 +1,2 @@
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?type=ws&security=none&path=/vless&sni=95.174.68.188#AE 🇦🇪 ┇ VLESS-WS-NTLS - Melbikomas UAB ┇ 95.174.68.188
+vless://14eccb4f-ca88-4732-b191-d8daacf63448@172.64.155.209:8443?type=xhttp&security=tls&sni=sinavm3.soft10.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-XHTTP-TLS - Melbikomas UAB ┇ 172.64.155.209

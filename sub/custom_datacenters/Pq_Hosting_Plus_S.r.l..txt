@@ -2,4 +2,3 @@ vmess://eyJ2IjoiMiIsInBzIjoiQUwgXHVkODNjXHVkZGU2XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVT
 vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?type=ws&security=none&path=/vless&sni=138.124.70.41#CH 🇨🇭 ┇ VLESS-WS-NTLS - Pq Hosting Plus S.r.l. ┇ 138.124.70.41
 vless://97daeafa-0744-38a0-9441-74d6cdb63e80@138.124.37.196:443?type=tcp&security=reality#CH 🇨🇭 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 138.124.37.196
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:45126?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 45.88.176.232
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 45.88.176.232

@@ -1,1 +1,2 @@
 vless://92d4c312-abe8-4a21-82bd-4d68bc9135d8@kreativ.meadowlaneatelier.com:443?type=tcp&security=reality&sni=kreativ.meadowlaneatelier.com&fp=chrome&flow=xtls-rprx-vision&pbk=fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c&sid=3306be60de417551#LV 🇱🇻 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 195.123.215.24
+vless://ce18d0eb-5c71-41f9-96e5-1632e22456e4@195.123.240.65:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 195.123.240.65

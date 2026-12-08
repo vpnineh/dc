@@ -1,3 +1,0 @@
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se5.h1clayd.shop:443?type=tcp&security=reality&path=/&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7#GB 🇬🇧 ┇ VLESS-TCP-RLT - Jisc Services Limited ┇ 136.148.222.188
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:24476?type=grpc&security=reality&sni=d58353g.nl5.h1clayd.lol&pbk=m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30&sid=ca97165046a795de#GB 🇬🇧 ┇ VLESS-GRPC-RLT - Jisc Services Limited ┇ 45.88.176.232
-vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls#GB 🇬🇧 ┇ VLESS-TCP-TLS - Jisc Services Limited ┇ 136.148.83.71

@@ -1,1 +1,0 @@
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@urk35.dendi.best:443?type=tcp&security=reality&sni=urk35.dendi.best&fp=chrome&flow=xtls-rprx-vision&pbk=dN1aRcsFNHiFHw9E6YVSOF1SR2H-ahW4gEuXdLvZeFw&sid=e01f#TR 🇹🇷 ┇ VLESS-TCP-RLT - Niobe Telekomunikasyon Bilisim Teknolojileri Yazilim Danismanlik Sanayi ve Ticaret Ltd. Sti. ┇ 77.245.158.199

@@ -1,3 +1,0 @@
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@82.24.142.137:4443?type=tcp&security=none&path=/alfa-ws#FR 🇫🇷 ┇ VLESS-TCP-NTLS - HVC-AS ┇ 82.24.142.137
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@82.24.142.137:2087?type=tcp&security=none&path=/alfa-ws#FR 🇫🇷 ┇ VLESS-TCP-NTLS - HVC-AS ┇ 82.24.142.137
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@82.24.142.137:2053?type=tcp&security=none&path=/alfa-ws#FR 🇫🇷 ┇ VLESS-TCP-NTLS - HVC-AS ┇ 82.24.142.137

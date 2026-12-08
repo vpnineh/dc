@@ -1,0 +1,1 @@
+vless://57715fc4-f787-4e90-9eb2-53fa515fbf37@207.65.189.9:443?type=tcp&security=tls#JP 🇯🇵 ┇ VLESS-TCP-TLS - Sony Network Communications Inc. ┇ 207.65.189.9

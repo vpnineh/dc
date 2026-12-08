@@ -1,1 +1,2 @@
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?type=tcp&security=none&path=/#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Jsc timeweb ┇ 5.23.53.44
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=/api/v2/nl-xhttp/&sni=ru-nltw1.wemakecode.ru&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Jsc timeweb ┇ 147.45.157.234

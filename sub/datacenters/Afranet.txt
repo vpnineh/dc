@@ -1,2 +1,0 @@
-vless://e2bef06b-9dc1-4a96-833a-d90a924b0c47@giti.molipen.ir:41562?type=xhttp&security=tls&path=/&sni=Giti.molipen.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Afranet ┇ 31.14.116.106
-vless://e2bef06b-9dc1-4a96-833a-d90a924b0c47@giti.molipen.ir:5432?type=ws&security=tls&path=/pen&sni=giti.molipen.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Afranet ┇ 31.14.116.106

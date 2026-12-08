@@ -1,0 +1,1 @@
+vless://aa9b24e6-8506-4c45-ab12-cbea8df24186@free.alphasubnet.ir:46517?type=tcp&security=tls&sni=free.alphasubnet.ir&fp=chrome#US 🇺🇸 ┇ VLESS-TCP-TLS - CNW ┇ 194.110.210.168

@@ -1,0 +1,1 @@
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?type=ws&security=none&path=/&sni=sg2.encryzon.com#US 🇺🇸 ┇ VLESS-WS-NTLS - LEASEWEB-USA-SFO ┇ 188.114.99.137

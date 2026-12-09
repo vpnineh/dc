@@ -1,5 +1,4 @@
-vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:443?type=ws&security=tls&path=/ws-vless&sni=n-eu-oidh.amberfieldtech.com&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Freakhosting ┇ 82.27.2.201
 vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:8443?type=tcp&security=reality&path=/&sni=n-eu-oidh.amberfieldtech.com&fp=chrome&flow=xtls-rprx-vision&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=3315a86ce173209a#DE 🇩🇪 ┇ VLESS-TCP-RLT - Freakhosting ┇ 82.27.2.201
-vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.229.61:4216?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Freakhosting ┇ 109.176.229.61
+vless://3878cfe7-36be-44d3-916d-08eb1ae0cec0@n-eu-oidh.amberfieldtech.com:10443?type=ws&security=tls&path=/ws-vless-free&sni=n-eu-oidh.amberfieldtech.com&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Freakhosting ┇ 82.27.2.201
+vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:443?type=ws&security=tls&path=/ws-vless&sni=n-eu-oidh.amberfieldtech.com&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Freakhosting ┇ 82.27.2.201
 vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.229.61:62433?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Freakhosting ┇ 109.176.229.61
-vless://918107a6-0f85-4081-b059-9a6cf87fae41@109.176.229.61:3256?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Freakhosting ┇ 109.176.229.61

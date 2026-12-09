@@ -1,1 +1,0 @@
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@portal-usa.peregrine-sub.net:25037?type=tcp&security=reality&sni=portal-usa.peregrine-sub.net&flow=xtls-rprx-vision&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&sid=c25cd373738c2b47#US 🇺🇸 ┇ VLESS-TCP-RLT - IS-AS-1 ┇ 216.219.92.105

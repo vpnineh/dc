@@ -1,1 +1,0 @@
-vless://304bdd4b-a005-422d-a815-915b7b2552ea@mrs.safe-connect.info:443?type=tcp&security=reality&sni=mrs.safe-connect.info&fp=firefox&flow=xtls-rprx-vision&pbk=esThHTzCY1Bnk1N9vPbcROctLNmKsBkSy1fvDKJ2718&sid=dc1118338b14fbd8#FR 🇫🇷 ┇ VLESS-TCP-RLT - Kaopu Cloud HK Limited ┇ 38.60.216.88

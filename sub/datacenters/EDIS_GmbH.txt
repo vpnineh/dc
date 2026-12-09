@@ -1,1 +1,1 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?type=grpc&security=reality&sni=3ac64dg.msk5.hopnode.icu&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&sid=36042356472229fd#RU 🇷🇺 ┇ VLESS-GRPC-RLT - EDIS GmbH ┇ 213.183.57.159
+vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?type=tcp&security=reality&sni=9a7c6ct.msk5.hopnode.icu&flow=xtls-rprx-vision&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c#RU 🇷🇺 ┇ VLESS-TCP-RLT - EDIS GmbH ┇ 213.183.57.159

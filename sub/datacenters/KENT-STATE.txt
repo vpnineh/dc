@@ -1,2 +1,1 @@
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@fi-sn.shelter-vpn.site:443?type=tcp&security=reality&sni=fi-sn.shelter-vpn.site&flow=xtls-rprx-vision&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#US 🇺🇸 ┇ VLESS-TCP-RLT - KENT-STATE ┇ 131.123.13.211
 vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?type=grpc&security=tls&sni=assets.mediahubcorp.uk#US 🇺🇸 ┇ VLESS-GRPC-TLS - KENT-STATE ┇ 131.123.31.161

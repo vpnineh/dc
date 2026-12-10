@@ -1,0 +1,3 @@
+vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:2083?type=grpc&security=tls&sni=216.9.226.74&fp=chrome#TR 🇹🇷 ┇ VLESS-GRPC-TLS - Fiba Cloud Operation Company, LLC ┇ 216.9.226.74
+vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:8443?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Fiba Cloud Operation Company, LLC ┇ 216.9.226.74
+vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:2087?type=ws&security=tls&path=/yt-950c3a3b&sni=216.9.226.74&fp=chrome#TR 🇹🇷 ┇ VLESS-WS-TLS - Fiba Cloud Operation Company, LLC ┇ 216.9.226.74

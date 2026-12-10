@@ -1,1 +1,2 @@
 vless://88896e1e-f57f-4756-8b8c-03c957c52638@n-eu-kdcs.cedarloopsync.com:8443?type=tcp&security=reality&sni=n-eu-kdcs.cedarloopsync.com&flow=xtls-rprx-vision&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b#DE 🇩🇪 ┇ VLESS-TCP-RLT - SP-NYJ ┇ 151.244.72.56
+vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?type=ws&security=tls&path=/ws-vless-free&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - SP-NYJ ┇ 151.244.72.56

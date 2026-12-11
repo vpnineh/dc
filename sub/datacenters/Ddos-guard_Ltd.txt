@@ -1,1 +1,2 @@
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?type=ws&security=tls&path=/ws/ek7Qp2mZ&sni=h1.werfad.online#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 185.178.208.140
+vless://22d00afb-5cfd-0001-b0f1-f5905bd9b6af@185.178.208.167:443?type=tcp&security=none&path=/session-ws#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Ddos-guard Ltd ┇ 185.178.208.167

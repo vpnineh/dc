@@ -1,1 +1,2 @@
+vless://e22e58e8-6834-4d09-896f-b49e0099062c@deone.zqpm.ir:22421?type=tcp&security=reality#DE 🇩🇪 ┇ VLESS-TCP-RLT - Papadakis IT ┇ 204.11.2.66
 vless://555bd59a-07db-4f19-868a-6f514d06947f@turkey.nyanners.ir:2032?type=ws&security=none&path=/audio#DE 🇩🇪 ┇ VLESS-WS-NTLS - Papadakis IT ┇ 204.11.2.152

@@ -1,4 +1,8 @@
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@201.8.89.174:2053?type=tcp&security=none&path=/alfa-ws#BR 🇧🇷 ┇ VLESS-TCP-NTLS - V tal ┇ 201.8.89.174
-vless://6dd17e9f-5b7c-466d-a53a-7c30f5dc8338@191.217.253.12:443?type=tcp&security=reality&sni=191.217.253.12&flow=xtls-rprx-vision&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 191.217.253.12
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.186:2053?type=tcp&security=tls&sni=191.217.215.186&fp=chrome&flow=xtls-rprx-vision#BR 🇧🇷 ┇ VLESS-TCP-TLS - V tal ┇ 191.217.215.186
 vless://01a21e01-6098-4c3b-a6fd-1a04d64d0c7f@cdn6.goonars.com:443?type=tcp&security=reality&sni=cdn6.goonars.com&fp=chrome&flow=xtls-rprx-vision&pbk=VWDBW2RS3o-oFBrSNdpncoaVVU8KixbPNHoj4-Wy7lM&sid=04a69fc6#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 201.51.10.240
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.186:2053?type=tcp&security=tls&sni=191.217.215.186&fp=firefox&flow=xtls-rprx-vision#BR 🇧🇷 ┇ VLESS-TCP-TLS - V tal ┇ 191.217.215.186
+vless://c9dcf142-10a2-4864-8359-71d4a211b512@191.217.253.12:443?type=tcp&security=reality&sni=191.217.253.12&fp=chrome&flow=xtls-rprx-vision&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 191.217.253.12
+vless://4277d04e-fc6a-4bbb-82a6-f0982f266bf8@priliv.tihiyomutick.ru:443?type=grpc&security=reality&sni=priliv.tihiyomutick.ru&fp=chrome&pbk=3A24ZzadGu_MpVz6gcbbnZYPuctGUHHBGBpkZRl4UTA&sid=1f46ef09467dc99d#BR 🇧🇷 ┇ VLESS-GRPC-RLT - V tal ┇ 187.7.205.109
+vless://d6e9109b-582b-49f4-8e58-535520698b27@177.202.66.231:443?type=tcp&security=none#BR 🇧🇷 ┇ VLESS-TCP-NTLS - V tal ┇ 177.202.66.231
+vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@1pland.createfilestoragemkhr.info:443?type=tcp&security=reality#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 152.234.249.46
+vless://9fcec32a-65db-45bb-a3bf-5ae3a0b5afff@191.44.19.47:443?type=tcp&security=reality#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 191.44.19.47

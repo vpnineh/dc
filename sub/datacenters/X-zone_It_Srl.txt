@@ -1,1 +1,1 @@
-vless://98042660-32ae-4fcd-bf3c-99b02ae8d047@82.152.132.211:8020?type=tcp&security=none#RO 🇷🇴 ┇ VLESS-TCP-NTLS - X-zone It Srl ┇ 82.152.132.211
+vless://6fae048c-a763-435a-a3e3-54fffec6ab8c@82.152.132.211:8020?type=tcp&security=none#RO 🇷🇴 ┇ VLESS-TCP-NTLS - X-zone It Srl ┇ 82.152.132.211

@@ -1,1 +1,2 @@
-vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?type=ws&security=none&path=/WEbSOCKLET#IR 🇮🇷 ┇ VLESS-WS-NTLS - Web Dadeh Paydar Co (Ltd) ┇ 80.244.7.114
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?type=ws&security=none&path=/WEbSOCKLET#IR 🇮🇷 ┇ VLESS-WS-NTLS - Web Dadeh Paydar Co (Ltd) ┇ 80.244.7.115
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFdlYiBEYWRlaCBQYXlkYXIgQ28gKEx0ZCkgXHUyNTA3IDE4NS45NC4xODAuNjYiLCJhZGQiOiJidWxnZ2cuc2hhZG93dzM0NS5pciIsInBvcnQiOjMwMzAsImlkIjoiMzZiODBjZmYtZGZjMi00MzBjLThlZDctNTc5OTQ4NWNkNTg4IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ

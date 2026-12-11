@@ -1,4 +1,0 @@
-vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.130:443?type=tcp&security=none#KZ 🇰🇿 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.198.111.130
-vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.146:443?type=tcp&security=none#KZ 🇰🇿 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.198.111.146
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?type=tcp&security=tls#RU 🇷🇺 ┇ VLESS-TCP-TLS - FIBERGRID ┇ 196.240.125.18
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?type=tcp&security=none&path=/lv#US 🇺🇸 ┇ VLESS-TCP-NTLS - FIBERGRID ┇ 196.240.5.25

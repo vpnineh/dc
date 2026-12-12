@@ -1,0 +1,1 @@
+vless://b212a11c-7fc1-4162-a9f1-800e63dee174@195.226.89.5:443?type=tcp&security=reality&sni=195.226.89.5&fp=chrome&flow=xtls-rprx-vision&pbk=_jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c&sid=efdd4e2f7510d814#DE 🇩🇪 ┇ VLESS-TCP-RLT - Payapp Digital, Uab ┇ 195.226.89.5

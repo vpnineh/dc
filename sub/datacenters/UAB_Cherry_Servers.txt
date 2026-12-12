@@ -1,2 +1,1 @@
-vless://eeb27ef5-7c71-410c-9bfb-2de5775d633f@46.166.168.75:10443?type=tcp&security=reality&path=/cdn/updates#LT 🇱🇹 ┇ VLESS-TCP-RLT - UAB Cherry Servers ┇ 46.166.168.75
 vless://2232d904-8e6a-4202-8240-6efd8aec02e9@app.betust.net:443?type=tcp&security=reality&sni=app.betust.net&fp=chrome&flow=xtls-rprx-vision&pbk=xNzdfy4hPv-IgM_MSn64FNQdb-UPu78pmM-GBE1HhSo&sid=ef5d4ad5#NL 🇳🇱 ┇ VLESS-TCP-RLT - UAB Cherry Servers ┇ 84.32.101.79

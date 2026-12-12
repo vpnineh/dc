@@ -1,2 +1,2 @@
-vless://8566d40b-bb83-44d1-a626-5fcc4b1c734f@fr.apziin.ir:8015?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.164
 vless://8566d40b-bb83-44d1-a626-5fcc4b1c734f@trk.apziin.ir:8012?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.160
+vless://8566d40b-bb83-44d1-a626-5fcc4b1c734f@fr.apziin.ir:8015?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.164

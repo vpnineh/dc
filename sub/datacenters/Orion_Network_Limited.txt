@@ -1,0 +1,1 @@
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?type=tcp&security=reality#SC 🇸🇨 ┇ VLESS-TCP-RLT - Orion Network Limited ┇ 196.242.10.27

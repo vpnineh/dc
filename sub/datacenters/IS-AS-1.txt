@@ -1,1 +1,2 @@
 vless://591e5123-12e1-4287-8842-702978562aa9@nl-3.extra-solutions.ru:443?type=tcp&security=reality&sni=nl-3.extra-solutions.ru&fp=chrome&flow=xtls-rprx-vision&pbk=HLKQ0JvyaZ16JNdl0pbEPkiVRYJDiZNzGz9prDMiw2s&sid=a1b2c3d4b5#DE 🇩🇪 ┇ VLESS-TCP-RLT - IS-AS-1 ┇ 178.18.147.14
+vless://45e66283-51ea-4184-8104-bef27b73b989@216.219.92.184:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - IS-AS-1 ┇ 216.219.92.184

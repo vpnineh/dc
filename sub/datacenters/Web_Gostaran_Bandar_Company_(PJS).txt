@@ -1,1 +1,2 @@
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFdlYiBHb3N0YXJhbiBCYW5kYXIgQ29tcGFueSAoUEpTKSBcdTI1MDcgMzcuMzIuNDQuMjA0IiwiYWRkIjoic3ItdmlwNS5hcndhbmRwaW5nLmNvbSIsInBvcnQiOjgwODAsImlkIjoiNzZjY2IxNjQtZjk0MS00Y2M1LWIwZDQtYTczZWVhYzgzOWI5IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
+vless://ce8697fc-7075-46c8-ba52-52b4f5d75f5d@web2.webbaz.pw:2096?type=ws&security=tls&path=/&sni=web2.webbaz.pw&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Web Gostaran Bandar Company (PJS) ┇ 37.32.45.62

@@ -1,0 +1,1 @@
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@132.243.242.216:9543?type=tcp&security=reality&sni=storage.yandexcloud.net&fp=chrome&flow=xtls-rprx-vision&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#RU 🇷🇺 ┇ VLESS-TCP-RLT - YANDEX LLC ┇ 132.243.242.216

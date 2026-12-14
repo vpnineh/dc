@@ -1,0 +1,1 @@
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&path=/api/v2/upload/498aee2dc35eba90cf437ae8&sni=pl1.efv.me&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Yug-Link Ltd. ┇ 185.138.90.76

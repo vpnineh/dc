@@ -1,0 +1,1 @@
+vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?type=tcp&security=reality&sni=mediakz-1cdn.cdcult.ru&fp=chrome&flow=xtls-rprx-vision&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 2.135.146.103

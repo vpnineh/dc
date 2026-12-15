@@ -1,1 +1,0 @@
-vless://009fcd4d-05c7-4f3b-8ad3-9dd27cc80cdd@nl03.oasisv.su:8445?type=tcp&security=reality&sni=nl03.oasisv.su&fp=firefox&flow=xtls-rprx-vision&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc#IQ 🇮🇶 ┇ VLESS-TCP-RLT - TigrisNet ┇ 81.90.29.121

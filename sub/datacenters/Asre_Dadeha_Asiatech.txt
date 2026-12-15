@@ -1,1 +1,1 @@
-vless://1b8c4944-7853-475e-a00e-5a2e4952f0cf@adgof.mgodping12.xyz:2087?type=grpc&security=tls&fp=chrome#IR 🇮🇷 ┇ VLESS-GRPC-TLS - Asre Dadeha Asiatech ┇ 193.151.141.5
+vless://bbf6e795-8870-4492-a893-12fca56ff165@adgof.mgodping12.xyz:2087?type=grpc&security=tls&fp=chrome#IR 🇮🇷 ┇ VLESS-GRPC-TLS - Asre Dadeha Asiatech ┇ 193.151.141.5

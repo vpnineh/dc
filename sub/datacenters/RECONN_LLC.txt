@@ -1,1 +1,1 @@
-vless://e37c7460-0d52-4c47-bc4e-930aa4d933b4@api.ashfieldatlas.top:443?type=tcp&security=reality&sni=api.ashfieldatlas.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#RU 🇷🇺 ┇ VLESS-TCP-RLT - RECONN LLC ┇ 45.128.131.6
+vless://e37c7460-0d52-4c47-bc4e-930aa4d933b4@api.ashfieldatlas.top:443?type=tcp&security=reality&sni=api.ashfieldatlas.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#RU 🇷🇺 ┇ VLESS-TCP-RLT - RECONN LLC ┇ 45.128.131.8

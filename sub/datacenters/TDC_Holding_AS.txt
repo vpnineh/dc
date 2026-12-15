@@ -1,1 +1,2 @@
 vless://awlix_ir@87.58.159.20:443?type=tcp&security=none#DK 🇩🇰 ┇ VLESS-TCP-NTLS - TDC Holding A/S ┇ 87.58.159.20
+vless://66808f1f-28be-450d-bbc1-231ea740e0fa@zib.internetsab.cv:443?type=grpc&security=tls&sni=zib.internetsab.cv&fp=chrome#DK 🇩🇰 ┇ VLESS-GRPC-TLS - TDC Holding A/S ┇ 87.58.155.123

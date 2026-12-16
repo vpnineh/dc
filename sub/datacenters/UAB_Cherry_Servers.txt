@@ -1,1 +1,2 @@
 vless://c545160d-48fb-2a68-c03c-e59973f828c1@v79qx52zqm.nextcloud.slowcozy.app:443?type=tcp&security=reality&sni=v79qx52zqm.nextcloud.slowcozy.app&fp=chrome&flow=xtls-rprx-vision&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6#LT 🇱🇹 ┇ VLESS-TCP-RLT - UAB Cherry Servers ┇ 188.214.135.162
+vless://7eea7347-c6dc-41e0-bf10-8dd0f750984e@lt.google-service765.com:443?type=tcp&security=tls&sni=lt.google-service765.com&fp=chrome&flow=xtls-rprx-vision#LT 🇱🇹 ┇ VLESS-TCP-TLS - UAB Cherry Servers ┇ 5.199.171.94

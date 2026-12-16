@@ -1,2 +1,2 @@
-vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?type=ws&security=tls&path=/api/editions/j14-de&sni=journal14.pocketfern.top&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Jsc timeweb ┇ 93.183.83.14
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=/api/v2/nl-xhttp/&sni=ru-nltw1.wemakecode.ru#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Jsc timeweb ┇ 109.196.102.70
+vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?type=ws&security=tls&path=/api/editions/j14-de&sni=journal14.pocketfern.top&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Jsc timeweb ┇ 93.183.83.14

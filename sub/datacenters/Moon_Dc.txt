@@ -1,0 +1,2 @@
+vless://8625c9ef-c3a2-4721-84a1-196a96304e39@dashboard57.hotservice.icu:443?type=tcp&security=reality&sni=dashboard57.hotservice.icu&fp=chrome&flow=xtls-rprx-vision&pbk=A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E&sid=736f2394#IQ 🇮🇶 ┇ VLESS-TCP-RLT - Moon Dc ┇ 45.132.180.124
+vless://8625c9ef-c3a2-4721-84a1-196a96304e39@mail51.hotservice.icu:443?type=tcp&security=reality&sni=mail51.hotservice.icu&fp=chrome&flow=xtls-rprx-vision&pbk=A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E&sid=736f2394#IQ 🇮🇶 ┇ VLESS-TCP-RLT - Moon Dc ┇ 45.132.180.236

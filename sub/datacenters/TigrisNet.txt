@@ -1,1 +1,1 @@
-vless://a5da7ea2-d145-4b69-a377-406565828f18@81.90.29.121:8445?type=tcp&security=reality#IQ 🇮🇶 ┇ VLESS-TCP-RLT - TigrisNet ┇ 81.90.29.121
+vless://b20ddec0-8de1-4cb5-bad3-dc923a7ec6eb@nl03.oasisv.su:8445?type=tcp&security=reality&sni=nl03.oasisv.su&fp=chrome&flow=xtls-rprx-vision&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc#IQ 🇮🇶 ┇ VLESS-TCP-RLT - TigrisNet ┇ 81.90.29.121

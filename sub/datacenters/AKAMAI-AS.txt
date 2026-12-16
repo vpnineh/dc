@@ -1,1 +1,1 @@
-vless://320b4aaa-5c2d-4222-885f-c6603af5351e@irann.qarlumo.ir:8442?type=xhttp&security=reality&path=/content&sni=shop-us-en.amd.com&fp=chrome&pbk=-CLL7vZbT6s89XUDa9ssN2AEGCTau3cZDuarhYuC8AA&sid=e0060dfcccde5e32#CA 🇨🇦 ┇ VLESS-XHTTP-RLT - AKAMAI-AS ┇ 87.107.194.151
+vless://320b4aaa-5c2d-4222-885f-c6603af5351e@irann.qarlumo.ir:8442?type=xhttp&security=reality&path=/content&sni=shop-us-en.amd.com&fp=chrome&pbk=-CLL7vZbT6s89XUDa9ssN2AEGCTau3cZDuarhYuC8AA&sid=e0060dfcccde5e32#US 🇺🇸 ┇ VLESS-XHTTP-RLT - AKAMAI-AS ┇ 87.107.194.151

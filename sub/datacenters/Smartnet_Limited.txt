@@ -1,0 +1,1 @@
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@modx-au.bachidze.com:443?type=tcp&security=reality&sni=modx-au.bachidze.com&fp=chrome&flow=xtls-rprx-vision&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE#DE 🇩🇪 ┇ VLESS-TCP-RLT - Smartnet Limited ┇ 45.131.65.250

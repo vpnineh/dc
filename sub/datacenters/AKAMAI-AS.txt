@@ -1,0 +1,1 @@
+vless://6b281c93-f0c1-434e-982e-933b5702211a@vi.amiranvip.sbs:9443?type=xhttp&security=reality&path=/gateway/api/resource&sni=www.microsoft.com&fp=chrome&pbk=TasMbpRwh3na3NUGxYr9dDaKHTv1t1eVF_6lf57_cjw&sid=9933#US 🇺🇸 ┇ VLESS-XHTTP-RLT - AKAMAI-AS ┇ 185.113.10.108

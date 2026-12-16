@@ -1,1 +1,1 @@
-vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?type=raw&security=reality&sni=smart2.khinikadze.com&fp=chrome&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8#US 🇺🇸 ┇ VLESS-RAW-RLT - FDCSERVERS ┇ 50.7.176.65
+vless://3bb97d46-789b-4229-88f6-9beb222a4137@smart2.khinikadze.com:443?type=tcp&security=reality&sni=smart2.khinikadze.com&fp=chrome&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 50.7.176.65

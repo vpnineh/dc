@@ -1,0 +1,1 @@
+vless://6b281c93-f0c1-434e-982e-933b5702211a@vi.amiranvip.sbs:8880?type=httpupgrade&security=tls&path=/app/v1/configuration&sni=vi.amiranvip.sbs&fp=chrome#IR 🇮🇷 ┇ VLESS-HTTPUPGRADE-TLS - Web Gostaran Shaina Shiraz LLC ┇ 185.113.10.108

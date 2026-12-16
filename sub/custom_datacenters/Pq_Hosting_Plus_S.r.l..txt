@@ -1,2 +1,2 @@
 vmess://eyJ2IjoiMiIsInBzIjoiQUwgXHVkODNjXHVkZGU2XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gUHEgSG9zdGluZyBQbHVzIFMuci5sLiBcdTI1MDcgNDUuMTUuMTcwLjIzNyIsImFkZCI6IjQ1LjE1LjE3MC4yMzciLCJwb3J0Ijo4MCwiaWQiOiI4MjBkNGI0Zi0zMzU3LTRkYzctOTM4MS02ZTVmZDUyYjVmMzkiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiItLS0iLCJwYXRoIjoiL3ZtZXNzLyJ9
-vless://107f9488-11b1-4b69-b57a-f8c6fbc9a7b2@assets.sosun4ik.top:443?type=grpc&security=reality&sni=assets.sosun4ik.top&fp=chrome&pbk=mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY&sid=c8df58dd5062193b#US 🇺🇸 ┇ VLESS-GRPC-RLT - Pq Hosting Plus S.r.l. ┇ 45.88.177.7
+vless://c265c336-cd1a-4a1b-8ad4-861e1416e618@185.156.110.20:880?type=tcp&security=none#HR 🇭🇷 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 185.156.110.20

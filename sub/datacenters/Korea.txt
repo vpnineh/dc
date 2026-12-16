@@ -1,0 +1,1 @@
+vless://76456f2c-332a-4342-8420-508bb608756d@uk.1more.mobileahmadreza.ir:8080?type=tcp&security=none#CA 🇨🇦 ┇ VLESS-TCP-NTLS - Korea ┇ 185.90.62.141

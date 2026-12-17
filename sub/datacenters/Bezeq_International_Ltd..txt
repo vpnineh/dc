@@ -1,2 +1,0 @@
-vless://a556f948-42cc-4746-9f68-9a501cf40e8b@e9cc2et.se-p1.hopnode.icu:443?type=tcp&security=reality&sni=e9cc2et.se-p1.hopnode.icu&flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174#IL 🇮🇱 ┇ VLESS-TCP-RLT - Bezeq International Ltd. ┇ 109.66.98.59
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@15b171g.nl7.h1clayd.click:443?type=grpc&security=reality&sni=15b171g.nl7.h1clayd.click&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c#IL 🇮🇱 ┇ VLESS-GRPC-RLT - Bezeq International Ltd. ┇ 109.66.98.46

@@ -1,1 +1,1 @@
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.86.147.158:443?type=tcp&security=none&path=/ws?x=w-ysyghu#RU 🇷🇺 ┇ VLESS-TCP-NTLS - LLC VK ┇ 185.86.147.158
+vless://00da270a-c35a-4102-afbc-2788ef40003a@185.86.147.158:443?type=ws&security=tls&path=/rgws?x=varris1&sni=portal.rerowros.ru#RU 🇷🇺 ┇ VLESS-WS-TLS - LLC VK ┇ 185.86.147.158

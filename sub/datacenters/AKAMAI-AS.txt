@@ -1,1 +1,0 @@
-vless://79044830-103f-4cfd-8520-b45a96ef488a@87.120.106.235:443?type=tcp&security=reality&sni=www.samsung.com&fp=chrome&flow=xtls-rprx-vision&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4#US 🇺🇸 ┇ VLESS-TCP-RLT - AKAMAI-AS ┇ 87.120.106.235

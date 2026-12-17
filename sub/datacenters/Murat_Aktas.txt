@@ -1,0 +1,2 @@
+vless://058cf952-988c-443b-848e-f6308572b67d@s101-alyp-83-np.gamerskadeh.ir:443?type=ws&security=tls&path=/hello-january&sni=s101-alyp-83-np.gamerskadeh.ir#TR 🇹🇷 ┇ VLESS-WS-TLS - Murat Aktas ┇ 188.132.174.83
+vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@188.132.174.14:24?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Murat Aktas ┇ 188.132.174.14

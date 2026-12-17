@@ -2,5 +2,5 @@ vmess://eyJ2IjoiMiIsInBzIjoiQUwgXHVkODNjXHVkZGU2XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVT
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?type=tcp&security=reality#BA 🇧🇦 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 45.15.179.54
 vless://a33f8c9f-d24b-40db-845a-eef7dcd8ac8c@138.124.250.114:443?type=tcp&security=reality#CH 🇨🇭 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 138.124.250.114
 vless://6202587f-82ec-4f57-8205-5d92d154034e@45.15.167.83:880?type=tcp&security=none#LI 🇱🇮 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 45.15.167.83
+vmess://eyJ2IjoiMiIsInBzIjoiTEkgXHVkODNjXHVkZGYxXHVkODNjXHVkZGVlIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFBxIEhvc3RpbmcgUGx1cyBTLnIubC4gXHUyNTA3IDQ1LjE1LjE2Ny44MyIsImFkZCI6IjQ1LjE1LjE2Ny44MyIsInBvcnQiOjY2MCwiaWQiOiJlMTYyYTQyNi1iM2MwLTQ5MjItYmJmMS03OTEyMWI5MjA1NDkiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
 vless://7f595d0e-3400-40f3-b375-75dc9bc23f73@pl3.omgcloud.ru:443?type=tcp&security=reality&sni=pl3.omgcloud.ru&fp=chrome&flow=xtls-rprx-vision&pbk=PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM#PL 🇵🇱 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 2.56.125.49
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@at-155-sk10.exibit-star.site:8444?type=xhttp&security=tls&path=/xh&sni=at-155-sk10.exibit-star.site&fp=chrome#US 🇺🇸 ┇ VLESS-XHTTP-TLS - Pq Hosting Plus S.r.l. ┇ 45.92.142.247

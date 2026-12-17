@@ -1,3 +1,4 @@
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gQWV6YSBJbnRlcm5hdGlvbmFsIEx0ZCBcdTI1MDcgNjIuNjAuMjE3LjE3OSIsImFkZCI6IjYyLjYwLjIxNy4xNzkiLCJwb3J0Ijo3Nzc3LCJpZCI6IjI3ODQ4NzM5LTdlNjItNDEzOC05ZmQzLTkzOGE2Mzk2NGI2YiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiL1E2MXNTMTdERGVveVBJcFQ4aGV6UmpuSHhYZVFvYmJmaXV1b2xPWSJ9
 vless://f62c2263-42f8-4e25-9ac7-960105dc5f5e@sub.python100.ir:542?type=tcp&security=none#FI 🇫🇮 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 83.147.216.15
 vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 89.208.113.16
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?type=tcp&security=reality#SE 🇸🇪 ┇ VLESS-TCP-RLT - Aeza International Ltd ┇ 150.241.87.52

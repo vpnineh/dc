@@ -1,1 +1,0 @@
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@185.143.178.113:443?type=tcp&security=reality#GE 🇬🇪 ┇ VLESS-TCP-RLT - LLC Ordunet ┇ 185.143.178.113

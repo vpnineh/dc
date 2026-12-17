@@ -1,2 +1,2 @@
-vless://184b7402-a936-4122-b915-17b1384bf759@routeatlas-net.top:443?type=tcp&security=reality&sni=routeatlas-net.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 67.159.44.198
 vless://3bb97d46-789b-4229-88f6-9beb222a4137@smart2.khinikadze.com:443?type=tcp&security=reality&sni=smart2.khinikadze.com&fp=chrome&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 50.7.176.65
+vless://184b7402-a936-4122-b915-17b1384bf759@routeatlas-net.top:443?type=tcp&security=reality&sni=routeatlas-net.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#US 🇺🇸 ┇ VLESS-TCP-RLT - FDCSERVERS ┇ 67.159.44.198

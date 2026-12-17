@@ -1,0 +1,2 @@
+vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@login.arakphone.ir:9742?type=tcp&security=reality&sni=aparat.com&fp=chrome&flow=xtls-rprx-vision&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&sid=525bcd72a73d3776#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fannavaran-e Idea Pardaz-e Saba PJSC ┇ 89.39.208.67
+vless://cacd1dcc-d209-458e-b548-73c8d26387b8@login.arakphone.ir:9420?type=tcp&security=reality&sni=aparat.com&fp=chrome&pbk=DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg&sid=7ae4a56aa135b02e#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fannavaran-e Idea Pardaz-e Saba PJSC ┇ 89.39.208.67

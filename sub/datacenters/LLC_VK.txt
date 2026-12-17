@@ -1,1 +1,1 @@
-vless://ed34be10-65c9-4933-9e05-213b2b5fc96c@gl5.cryposikel.ru:443?type=tcp&security=tls&sni=gl5.cryposikel.ru&fp=chrome&flow=xtls-rprx-vision#RU 🇷🇺 ┇ VLESS-TCP-TLS - LLC VK ┇ 109.120.183.134
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.86.147.158:443?type=tcp&security=none&path=/ws?x=w-ysyghu#RU 🇷🇺 ┇ VLESS-TCP-NTLS - LLC VK ┇ 185.86.147.158

@@ -1,2 +1,0 @@
-vless://b4259b39-4b46-41d9-8182-f6f2af79f048@194.59.40.85:13443?type=tcp&security=reality&sni=edge.bruhvpn.ru&fp=chrome&flow=xtls-rprx-vision&pbk=UEWZ6lJ3HYU8LVIjgE1vxUAWLxV99efzOUKEcKSXgyQ&sid=8db69393ea85ec73#GB 🇬🇧 ┇ VLESS-TCP-RLT - Big Data Host LLC ┇ 194.59.40.85
-vless://c69d7ecb-a6f6-4785-89a9-3198bf21f8ba@194.59.40.85:10443?type=tcp&security=reality#GB 🇬🇧 ┇ VLESS-TCP-RLT - Big Data Host LLC ┇ 194.59.40.85

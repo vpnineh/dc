@@ -1,2 +1,1 @@
 vless://e403856e-4e50-49e6-9edc-d9536a803a6a@141.193.27.4:80?type=ws&security=none&path=/pyip=Telegram🇨🇳+@WangCai2#US 🇺🇸 ┇ VLESS-WS-NTLS - BECKS ┇ 141.193.27.4
-vless://4c687ae5-3a56-4269-950c-ea7306db566d@miva.netvia.ir:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - BECKS ┇ 141.193.27.7

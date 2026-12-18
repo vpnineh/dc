@@ -1,1 +1,0 @@
-vless://00da270a-c35a-4102-afbc-2788ef40003a@185.86.147.158:443?type=ws&security=tls&path=/rgws?x=varris1&sni=portal.rerowros.ru#RU 🇷🇺 ┇ VLESS-WS-TLS - LLC VK ┇ 185.86.147.158

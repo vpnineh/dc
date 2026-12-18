@@ -1,1 +1,1 @@
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@public.external.exit51.eclipsecore.is:443?type=tcp&security=tls&path=/api/v4/media/promo/#ES 🇪🇸 ┇ VLESS-TCP-TLS - Ap Interactive Solutions Sl ┇ 171.22.18.65
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@171.22.18.65:443?type=tcp&security=tls&path=/api/v4/media/promo/#ES 🇪🇸 ┇ VLESS-TCP-TLS - Ap Interactive Solutions Sl ┇ 171.22.18.65

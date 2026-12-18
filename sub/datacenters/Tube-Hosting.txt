@@ -1,1 +1,1 @@
-vless://954f7311-ebff-411e-ac47-188ad1f7e3cb@kejeci.hagrid-connected.com:443?type=tcp&security=tls&sni=kejeci.hagrid-connected.com&fp=chrome&flow=xtls-rprx-vision#NL 🇳🇱 ┇ VLESS-TCP-TLS - Tube-Hosting ┇ 45.137.203.230
+vless://954f7311-ebff-411e-ac47-188ad1f7e3cb@kejeci.hagrid-connected.com:443?type=tcp&security=tls&sni=kejeci.hagrid-connected.com&fp=chrome&flow=xtls-rprx-vision#NL 🇳🇱 ┇ VLESS-TCP-TLS - Tube-Hosting ┇ 45.137.203.232

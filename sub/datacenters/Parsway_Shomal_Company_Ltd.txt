@@ -1,1 +1,0 @@
-vless://12170302-0baf-449e-964c-e99ed43bcbaa@ir.panel.studebaker.ir:35229?type=tcp&security=tls&fp=chrome#IR 🇮🇷 ┇ VLESS-TCP-TLS - Parsway Shomal Company Ltd ┇ 213.176.120.120

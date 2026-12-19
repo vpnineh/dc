@@ -1,0 +1,2 @@
+vless://69a9c571-1539-4fe4-8227-2d98314b7ff5@login.arakphone.ir:1255?type=tcp&security=reality&sni=farsroid.ir&fp=chrome&flow=xtls-rprx-vision&pbk=wN0rhCZIOhK--scag8LhnrEk5eDgEUQWat61ZtFcsj0&sid=7e1e2243074d2aef#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 89.39.208.67
+vless://ba6c4aaa-dd62-4f48-a799-4e96aebc9ec0@tr.apziin.ir:8011?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.176

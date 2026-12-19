@@ -1,5 +1,1 @@
-vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:8080?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - First Digital TV Ltd ┇ 95.182.89.29
-vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:32697?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - First Digital TV Ltd ┇ 95.182.89.29
-vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:4380?type=grpc&security=none#RU 🇷🇺 ┇ VLESS-GRPC-NTLS - First Digital TV Ltd ┇ 95.182.89.29
-vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:16722?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - First Digital TV Ltd ┇ 95.182.89.29
 vmess://eyJ2IjoiMiIsInBzIjoiUlUgXHVkODNjXHVkZGY3XHVkODNjXHVkZGZhIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEZpcnN0IERpZ2l0YWwgVFYgTHRkIFx1MjUwNyA5NS4xODIuODAuMjQyIiwiYWRkIjoiOTUuMTgyLjgwLjI0MiIsInBvcnQiOjQ0MywiaWQiOiI4MDNjZDExNi01NmY2LTQ2ODAtOWVmNy04MmUyZGVkNTgxMGIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9

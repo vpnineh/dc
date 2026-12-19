@@ -1,0 +1,2 @@
+vless://bc0965a7-f3a2-41e7-a93e-6e8de5853d0c@login.arakphone.ir:1255?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Netmihan Communication Company Ltd ┇ 89.39.208.67
+vless://d949a7c5-9732-49a8-9433-90322b6f9a33@login.arakphone.ir:9742?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Netmihan Communication Company Ltd ┇ 89.39.208.67

@@ -1,1 +1,2 @@
+vless://b8eeb3e8-0049-5247-e2d1-cc1f3bb81928@fngpya-se.happy-cozy.com:443?type=tcp&security=reality#LT 🇱🇹 ┇ VLESS-TCP-RLT - Hivelocity LLC ┇ 84.32.154.0
 vless://dd5bed0b-ee77-481b-9f2c-250a632ddd9f@get.jarbook.net:443?type=tcp&security=reality&sni=get.jarbook.net&fp=ios&flow=xtls-rprx-vision&pbk=BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs&sid=c6f97313#LT 🇱🇹 ┇ VLESS-TCP-RLT - Hivelocity LLC ┇ 84.32.154.73

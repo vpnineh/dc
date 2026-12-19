@@ -1,1 +1,1 @@
-vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?type=tcp&security=tls#AT 🇦🇹 ┇ VLESS-TCP-TLS - LEVEL3 ┇ 8.6.112.0
+vless://eac64826-e281-49c2-88bf-cd0078675b09@8.6.112.0:443?type=tcp&security=none&path=/Nu2VsE5wrioADb0C#AT 🇦🇹 ┇ VLESS-TCP-NTLS - LEVEL3 ┇ 8.6.112.0

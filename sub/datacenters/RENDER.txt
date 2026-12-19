@@ -1,2 +1,2 @@
-vless://b4eaf2d7-eb7c-42da-860e-651f5213641d@tgproxy-0db41f.onrender.com:443?type=ws&security=tls&path=/ws/b4eaf2d7-eb7c-42da-860e-651f5213641d&sni=tgproxy-0db41f.onrender.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - RENDER ┇ 216.24.57.18
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@render.com:2095?type=httpupgrade&security=none&path=/#US 🇺🇸 ┇ VLESS-HTTPUPGRADE-NTLS - RENDER ┇ 216.24.57.1
+vless://b4eaf2d7-eb7c-42da-860e-651f5213641d@tgproxy-0db41f.onrender.com:443?type=ws&security=tls&path=/ws/b4eaf2d7-eb7c-42da-860e-651f5213641d&sni=tgproxy-0db41f.onrender.com&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - RENDER ┇ 216.24.57.16

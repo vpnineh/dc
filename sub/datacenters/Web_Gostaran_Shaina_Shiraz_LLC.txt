@@ -1,1 +1,1 @@
-vless://427a9f06-9dfa-44e7-962e-30619ca8feae@185.113.10.135:443?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Web Gostaran Shaina Shiraz LLC ┇ 185.113.10.135
+vless://8110f4c1-9f71-464c-bb3e-8f573fdd82f0@vi.amiranvip.sbs:8880?type=httpupgrade&security=tls&path=/app/v1/configuration&sni=vi.amiranvip.sbs&fp=chrome#IR 🇮🇷 ┇ VLESS-HTTPUPGRADE-TLS - Web Gostaran Shaina Shiraz LLC ┇ 185.113.10.108

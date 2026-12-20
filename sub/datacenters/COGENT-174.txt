@@ -1,2 +1,1 @@
 vless://58c71bfc-ec29-4b4a-b255-b32d9bc4b125@38.125.120.177:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - COGENT-174 ┇ 38.125.120.177
-vless://d49d7020-7adb-4c66-920b-8f852d5249de@v2new.nimbaha9.ir:8080?type=ws&security=none&path=/XDS45#VE 🇻🇪 ┇ VLESS-WS-NTLS - COGENT-174 ┇ 38.17.64.199

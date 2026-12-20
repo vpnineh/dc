@@ -1,0 +1,1 @@
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.116.172.16:52014?type=tcp&security=reality#GB 🇬🇧 ┇ VLESS-TCP-RLT - Next Global Services L.p. ┇ 185.116.172.16

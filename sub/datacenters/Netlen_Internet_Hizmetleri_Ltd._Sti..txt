@@ -1,1 +1,1 @@
-vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@laptop.samesung.tr:16400?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Netlen Internet Hizmetleri Ltd. Sti. ┇ 77.92.151.74
+vless://0bb5fe65-891f-48ec-ac4d-9a594a14fcc5@laptop.samesung.tr:16400?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - Netlen Internet Hizmetleri Ltd. Sti. ┇ 77.92.151.74

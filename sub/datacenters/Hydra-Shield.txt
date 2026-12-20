@@ -1,1 +1,0 @@
-vless://83dbea21-0fcb-4946-9373-236f6ed511ce@rout-gemini-2.netvpslink.ru:443?type=tcp&security=reality&sni=rout-gemini-2.netvpslink.ru&fp=chrome&flow=xtls-rprx-vision&pbk=6gZcYWJw3Yyqm-F-Re0fKsFU13sk1qpph2IfSuQLJEg&sid=8b30b230762c8cfd#DE 🇩🇪 ┇ VLESS-TCP-RLT - Hydra-Shield ┇ 45.134.38.132

@@ -1,3 +1,4 @@
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?type=tcp&security=reality#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.83
-vless://66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2@4cbbbbt.nl28.hopnode.icu:443?type=tcp&security=reality&sni=4cbbbbt.nl28.hopnode.icu&fp=chrome&pbk=udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ&sid=fa70d1e471ada5da#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.5
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl26.hopnode.icu:443?type=tcp&security=reality&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.2
+vless://251512ff-864f-5f97-a812-cf5a90cdc6c5@694331t.pl9.pellwick.top:443?type=tcp&security=reality&sni=694331t.pl9.pellwick.top&fp=chrome&pbk=C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins&sid=4bda0c0b9e54b8ee#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.5
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?type=tcp&security=reality#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.169
+vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&sni=dc56f0g.pl6.hopnode.icu&fp=chrome&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300#IT 🇮🇹 ┇ VLESS-GRPC-RLT - HVC-AS ┇ 82.24.154.3

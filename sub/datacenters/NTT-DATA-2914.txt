@@ -1,1 +1,2 @@
-vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?type=tcp&security=reality&sni=gm.omgcloud.ru&flow=xtls-rprx-vision&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI#JP 🇯🇵 ┇ VLESS-TCP-RLT - NTT-DATA-2914 ┇ 217.60.27.7
+vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - NTT-DATA-2914 ┇ 31.57.24.177
+vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?type=tcp&security=reality#JP 🇯🇵 ┇ VLESS-TCP-RLT - NTT-DATA-2914 ┇ 217.60.27.7

@@ -1,2 +1,2 @@
 vless://251512ff-864f-5f97-a812-cf5a90cdc6c5@694331t.pl9.pellwick.top:443?type=tcp&security=reality&sni=694331t.pl9.pellwick.top&fp=chrome&pbk=C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins&sid=4bda0c0b9e54b8ee#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.162
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?type=tcp&security=reality#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.169
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?type=tcp&security=reality&sni=8d3887t.nl25.h1clayd.shop&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.169

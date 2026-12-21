@@ -1,1 +1,1 @@
-vless://9c999b98-0b75-4af4-8324-249946a8fd38@de.vizonet.packetfastx.ir:19447?type=ws&security=tls&path=/dews&sni=de.vizonet.packetfastx.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Dade Samane Fanava Company (PJS) ┇ 78.157.32.121
+vless://9c999b98-0b75-4af4-8324-249946a8fd38@de.vizonet.packetfastx.ir:19447?type=ws&security=tls&path=/dews&sni=de.vizonet.packetfastx.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Dade Samane Fanava Company (PJS) ┇ 78.157.36.61

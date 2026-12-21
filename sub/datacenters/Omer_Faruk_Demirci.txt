@@ -1,1 +1,0 @@
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?type=tcp&security=reality#LT 🇱🇹 ┇ VLESS-TCP-RLT - Omer Faruk Demirci ┇ 195.206.235.74

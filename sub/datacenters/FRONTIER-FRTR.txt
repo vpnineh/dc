@@ -1,1 +1,0 @@
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@194.238.79.86:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - FRONTIER-FRTR ┇ 194.238.79.86

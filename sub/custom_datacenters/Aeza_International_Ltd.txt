@@ -1,3 +1,2 @@
-vless://8be01479-c393-53a3-aa52-2793f97f54cc@62.60.239.64:443?type=tcp&security=reality#AT 🇦🇹 ┇ VLESS-TCP-RLT - Aeza International Ltd ┇ 62.60.239.64
 vless://f62c2263-42f8-4e25-9ac7-960105dc5f5e@sub.python100.ir:542?type=tcp&security=none#FI 🇫🇮 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 83.147.216.15
 vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 89.208.113.16

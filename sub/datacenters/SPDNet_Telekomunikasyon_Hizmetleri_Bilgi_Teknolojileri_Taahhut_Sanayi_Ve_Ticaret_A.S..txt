@@ -1,1 +1,0 @@
-vless://6cadd54d-e44d-445a-98a3-b839d844336c@139.28.169.103:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - SPDNet Telekomunikasyon Hizmetleri Bilgi Teknolojileri Taahhut Sanayi Ve Ticaret A.S. ┇ 139.28.169.103

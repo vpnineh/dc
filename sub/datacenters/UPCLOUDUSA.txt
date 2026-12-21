@@ -1,2 +1,1 @@
-vless://eab90eed-4f0f-4160-baac-f9e64fbb5a35@usa.rehan-iogsar.ir:8443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 209.50.51.119
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@194.113.74.166:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 194.113.74.166

@@ -1,0 +1,1 @@
+vless://802a12fe-44f6-450e-91db-c1c796d6550e@france-org.whooisthebest.ir:26096?type=tcp&security=none&path=/#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Verycloud SAS ┇ 82.22.77.154

@@ -1,1 +1,0 @@
-vless://538b9977-6669-42f9-b6c9-7457ecd017df@workable-monster-18048-2053.box.upstash.dev:443?type=ws&security=tls&path=/&sni=workable-monster-18048-2053.box.upstash.dev#US 🇺🇸 ┇ VLESS-WS-TLS - AMAZON-AES ┇ 54.225.184.196

@@ -1,0 +1,1 @@
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Yug-Link Ltd. ┇ 185.138.90.170

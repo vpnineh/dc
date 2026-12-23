@@ -1,1 +1,2 @@
 vless://8110f4c1-9f71-464c-bb3e-8f573fdd82f0@vi.amiranvip.sbs:2087?type=tcp&security=reality&sni=wwwqa.microsoft.com&fp=chrome&pbk=JyAvxc9er4U0SswyeRtv5LXXYxS1zpatMV-CDSrsERE&sid=b280d8805b2c67#US 🇺🇸 ┇ VLESS-TCP-RLT - AKAMAI-AS ┇ 185.113.10.108
+vless://dd75a6e1-940b-466c-a5a1-a5dfd0bca5b4@178.105.168.171:1762?type=xhttp&security=reality&sni=connect.amd.com&fp=chrome&pbk=mVBY-VecIFDoFs6EM_JxLhb-XdnMiW8WsgckypjGZF4&sid=d03f48#US 🇺🇸 ┇ VLESS-XHTTP-RLT - AKAMAI-AS ┇ 178.105.168.171

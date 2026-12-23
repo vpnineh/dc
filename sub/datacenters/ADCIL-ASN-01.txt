@@ -1,3 +1,2 @@
-vless://63ee258c-03ec-43de-9e35-5992ba981d2e@144.31.174.6:11443?type=tcp&security=reality&sni=153.76.190.38&fp=firefox&flow=xtls-rprx-vision&pbk=iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY&sid=2469c9b9343568c6#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.174.6
+vless://e84e0918-68ca-4fcc-a1d1-b566fd9ac7ee@193.23.201.133:5432?type=tcp&security=tls&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - ADCIL-ASN-01 ┇ 193.23.201.133
 vless://e84e0918-68ca-4fcc-a1d1-b566fd9ac7ee@193.23.201.65:5432?type=tcp&security=tls&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - ADCIL-ASN-01 ┇ 193.23.201.65
-vless://79704a6d-2e0d-401e-b059-023b408c2acf@144.31.172.121:11443?type=tcp&security=reality&sni=144.31.172.121&fp=chrome&flow=xtls-rprx-vision&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.172.121

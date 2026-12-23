@@ -1,0 +1,1 @@
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@trx.tools:443?type=ws&security=tls&path=/api/v2/partner-ddg/&sni=trx.tools&fp=edge#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 185.178.208.167

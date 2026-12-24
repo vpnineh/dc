@@ -1,0 +1,2 @@
+vless://75960ef9-7248-118d-2750-fd4447b7b99b@dl-ir1-de1.yasopptima.ir:4001?type=ws&security=tls&path=/b6f5867694b4&sni=dl-ir1-de1.yasopptima.ir#IR 🇮🇷 ┇ VLESS-WS-TLS - Tose Ertebatat Avid Mehregan Co.pjsc ┇ 178.239.157.13
+vless://75960ef9-7248-118d-2750-fd4447b7b99b@dl-ir1-nl1.yasopptima.ir:4002?type=ws&security=tls&path=/b6f5867694b4&sni=dl-ir1-nl1.yasopptima.ir#IR 🇮🇷 ┇ VLESS-WS-TLS - Tose Ertebatat Avid Mehregan Co.pjsc ┇ 178.239.157.13

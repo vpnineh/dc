@@ -1,2 +1,0 @@
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Perviy TSOD LLC ┇ 185.103.164.69
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?type=xhttp&security=tls&path=/xh&sni=ch3.skskks.top&fp=chrome#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - Perviy TSOD LLC ┇ 185.103.164.69

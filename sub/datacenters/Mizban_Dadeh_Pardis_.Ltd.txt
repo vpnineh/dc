@@ -1,2 +1,0 @@
-vless://c2d7a1c7-6cc4-4fc9-9cb9-a425511f6dcb@araq.pedianic.ir:659?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Mizban Dadeh Pardis .Ltd ┇ 88.218.16.231
-vless://374df395-eb09-4da3-a1be-98327a8fd885@fr.hyperlinkbt.com:11107?type=tcp&security=tls&sni=fr.hyperlinkbt.com&fp=chrome&flow=xtls-rprx-vision#IR 🇮🇷 ┇ VLESS-TCP-TLS - Mizban Dadeh Pardis .Ltd ┇ 193.228.169.197

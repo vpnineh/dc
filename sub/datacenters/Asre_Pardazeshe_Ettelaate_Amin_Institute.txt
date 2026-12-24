@@ -1,1 +1,0 @@
-vless://827396b7-5bc0-53ed-9a7f-7c7c099ca562@ir.persion.shop:443?type=tcp&security=reality&sni=ir.persion.shop&fp=chrome&flow=xtls-rprx-vision&pbk=RtwYsUguNj-_QohsPZtCObepVHlO_e0bsWkWt4tus1Q&sid=2c98862f#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asre Pardazeshe Ettelaate Amin Institute ┇ 217.198.190.124

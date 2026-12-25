@@ -1,1 +1,0 @@
-vless://cb78e163-72ac-40ef-91a7-f75490b60484@edge-b7e591.cdn-edge-cache.art:443?type=tcp&security=reality&sni=edge-b7e591.cdn-edge-cache.art&fp=chrome&flow=xtls-rprx-vision&pbk=KKC8ZQVWcEuxJ61AV941ZZQTVLz5duT0Sf4ETBO3bE0&sid=6115ddcda222a62f#DE 🇩🇪 ┇ VLESS-TCP-RLT - GHOSTnet GmbH ┇ 5.175.252.193

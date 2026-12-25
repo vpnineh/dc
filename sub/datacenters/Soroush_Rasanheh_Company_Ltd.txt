@@ -1,1 +1,0 @@
-vless://374df395-eb09-4da3-a1be-98327a8fd885@fr.hyperlinkbt.com:11107?type=tcp&security=tls&sni=fr.hyperlinkbt.com&fp=chrome&flow=xtls-rprx-vision#IR 🇮🇷 ┇ VLESS-TCP-TLS - Soroush Rasanheh Company Ltd ┇ 87.107.126.68

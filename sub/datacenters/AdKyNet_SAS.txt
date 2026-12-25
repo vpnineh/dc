@@ -1,1 +1,0 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - AdKyNet SAS ┇ 155.117.215.16

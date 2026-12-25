@@ -1,0 +1,1 @@
+vless://21eec5ae-e1df-4515-94ea-675afcf9432f@sadovaya193.net:443?type=raw&security=reality&sni=sadovaya193.net&fp=chrome&flow=xtls-rprx-vision&pbk=w3hR6b7WmUzHZyCQ7Fj2y_6POq-sF_eJY6CLyRiN9zs&sid=98b2b59f5b0f4ccc#RU 🇷🇺 ┇ VLESS-RAW-RLT - S.c. Infotech-grup S.r.l. ┇ 193.233.246.56

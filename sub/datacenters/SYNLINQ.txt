@@ -1,2 +1,1 @@
 vless://802a12fe-44f6-450e-91db-c1c796d6550e@germany-org.whooisthebest.ir:26096?type=tcp&security=none&flow=xtls-rprx-vision#DE 🇩🇪 ┇ VLESS-TCP-NTLS - SYNLINQ ┇ 37.114.51.44
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@185.132.55.146:443?type=xhttp&security=tls&path=/api/v4/media/session/poll&sni=185.132.55.146#TR 🇹🇷 ┇ VLESS-XHTTP-TLS - SYNLINQ ┇ 185.132.55.146

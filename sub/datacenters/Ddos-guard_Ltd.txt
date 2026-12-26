@@ -1,0 +1,2 @@
+vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&security=tls&path=/session-ws&sni=cdn.playremote.stream&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 95.129.236.176
+vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?type=ws&security=tls&path=/session-ws&sni=cdn.dobrotogether.fun&fp=chrome#RU 🇷🇺 ┇ VLESS-WS-TLS - Ddos-guard Ltd ┇ 91.215.42.128

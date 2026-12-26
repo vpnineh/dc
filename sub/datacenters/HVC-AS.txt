@@ -1,1 +1,0 @@
-vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@82.24.154.37:443?type=tcp&security=reality#IT 🇮🇹 ┇ VLESS-TCP-RLT - HVC-AS ┇ 82.24.154.37

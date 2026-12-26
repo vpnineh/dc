@@ -1,1 +1,1 @@
-vless://29da874a-6d2d-4859-a68b-57e5ae4cd3c3@141.0.187.6:11443?type=tcp&security=reality#FR 🇫🇷 ┇ VLESS-TCP-RLT - Ddo Organisation SAS ┇ 141.0.187.6
+vless://29da874a-6d2d-4859-a68b-57e5ae4cd3c3@141.0.187.6:11443?type=tcp&security=reality&sni=141.0.187.6&fp=chrome&flow=xtls-rprx-vision&pbk=945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg&sid=21bb339df984afbd#FR 🇫🇷 ┇ VLESS-TCP-RLT - Ddo Organisation SAS ┇ 141.0.187.6

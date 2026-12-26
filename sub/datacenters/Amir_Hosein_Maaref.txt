@@ -1,1 +1,0 @@
-vless://bdfee175-0644-47d0-ac5a-1b10a42629d2@lite-gr2.zivoryx.ir:8880?type=ws&security=tls&path=/lite&sni=lite-gr2.zivoryx.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Amir Hosein Maaref ┇ 85.133.216.16

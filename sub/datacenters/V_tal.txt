@@ -1,6 +1,8 @@
-vless://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3211.ch2-dlw31.wcloud.su:8443?type=grpc&security=tls&sni=cli3211.ch2-dlw31.wcloud.su#BR 🇧🇷 ┇ VLESS-GRPC-TLS - V tal ┇ 179.236.128.86
 vless://01a21e01-6098-4c3b-a6fd-1a04d64d0c7f@cdn6.goonars.com:443?type=tcp&security=reality&sni=cdn6.goonars.com&fp=chrome&flow=xtls-rprx-vision&pbk=VWDBW2RS3o-oFBrSNdpncoaVVU8KixbPNHoj4-Wy7lM&sid=04a69fc6#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 201.51.10.240
-vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?type=ws&security=tls&path=/media/ws/&sni=voucherportal.cleanfoodshop.org&fp=chrome#BR 🇧🇷 ┇ VLESS-WS-TLS - V tal ┇ 179.254.166.6
-vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@cli3056.tr2-bk6.wcloud.su:443?type=tcp&security=reality#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 179.236.128.200
-vless://0e6cffcf-643a-44e1-b609-a12a052a124e@orbitalmeshnet.top:443?type=tcp&security=reality&sni=orbitalmeshnet.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 189.74.116.34
 vless://43af3730-a906-4937-8c78-058dafe6260a@de1.song69.fun:2118?type=tcp&security=reality&sni=de1.song69.fun&fp=chrome&flow=xtls-rprx-vision&pbk=pvgNn1v3EzCHgrPLKSqxQzPQIdLfvLhhRnubL0jRJTI#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 201.8.89.122
+vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?type=ws&security=tls&path=/media/ws/&sni=voucherportal.cleanfoodshop.org&fp=firefox#BR 🇧🇷 ┇ VLESS-WS-TLS - V tal ┇ 179.254.166.6
+vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@187.52.41.236:2083?type=xhttp&security=reality&path=/vectra-xhttp-test&sni=187.52.41.236&fp=chrome&pbk=tC1GePGHrAIo9QMKCNXOvfqLe0Be74pZ8NAHIkZ8KR8&sid=01aab7b64049fae#BR 🇧🇷 ┇ VLESS-XHTTP-RLT - V tal ┇ 187.52.41.236
+vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?type=tcp&security=none#BR 🇧🇷 ┇ VLESS-TCP-NTLS - V tal ┇ 179.254.166.3
+vless://0e6cffcf-643a-44e1-b609-a12a052a124e@orbitalmeshnet.top:443?type=tcp&security=reality&sni=orbitalmeshnet.top&fp=chrome&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 189.74.116.34
+vless://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3211.ch2-dlw31.wcloud.su:8443?type=grpc&security=tls&sni=cli3211.ch2-dlw31.wcloud.su#BR 🇧🇷 ┇ VLESS-GRPC-TLS - V tal ┇ 179.236.128.86
+vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@cli3056.tr2-bk6.wcloud.su:443?type=tcp&security=reality#BR 🇧🇷 ┇ VLESS-TCP-RLT - V tal ┇ 179.236.128.200

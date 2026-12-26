@@ -1,1 +1,1 @@
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?type=tcp&security=reality#RU 🇷🇺 ┇ VLESS-TCP-RLT - LLC VK ┇ 185.86.147.201
+vless://c28dabec-ac32-4389-b6ae-5dbb00c760b1@pl06d.kubservice.icu:443?type=tcp&security=reality&sni=pl06d.kubservice.icu&fp=chrome&flow=xtls-rprx-vision&pbk=z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU#RU 🇷🇺 ┇ VLESS-TCP-RLT - LLC VK ┇ 87.239.111.136

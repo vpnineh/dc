@@ -1,4 +1,2 @@
-vless://1fb94d39-6026-497d-91a6-95ccf82c4d19@runner2.panelsaz.com:2087?type=ws&security=none&path=/upl#IR 🇮🇷 ┇ VLESS-WS-NTLS - GeniusMind S.A. ┇ 62.60.144.122
 vless://a8d41546-37ba-4be7-b466-a6b4075650ca@04--gr.napsternetx.ir:999?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.102
-vless://e9e5e3e4-13e3-48a4-81ca-712d8d6420a3@01--ir.napsternetx.ir:1014?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.9
-vless://e9e5e3e4-13e3-48a4-81ca-712d8d6420a3@dubai.napsternetx.ir:1008?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.105
+vless://a8d41546-37ba-4be7-b466-a6b4075650ca@dubai.napsternetx.ir:1008?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.105

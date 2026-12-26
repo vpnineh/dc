@@ -1,1 +1,0 @@
-vless://b414ba1c-31c9-4fe5-aabf-2701eda5010f@144.31.172.121:11443?type=tcp&security=reality&sni=141.0.187.27&fp=chrome&flow=xtls-rprx-vision&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.172.121

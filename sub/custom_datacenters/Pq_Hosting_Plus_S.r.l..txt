@@ -1,6 +1,4 @@
-vmess://eyJ2IjoiMiIsInBzIjoiR0IgXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFBxIEhvc3RpbmcgUGx1cyBTLnIubC4gXHUyNTA3IDIuNTYuMTc5Ljg2IiwiYWRkIjoiMi41Ni4xNzkuODYiLCJwb3J0Ijo2NjAsImlkIjoiMDE0YmZlYjUtYWJhNy00YmY4LThmM2UtMmIzODcyYTg2MTkxIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
-vless://004f2313-d484-48f6-9434-f8191d34a5bd@2.56.179.86:880?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 2.56.179.86
-vless://707e84bc-b450-4dae-985b-712fc87bf234@sw.remisooo.com:2083?type=xhttp&security=tls&path=/sw-direct-2&sni=sw.remisooo.com&fp=chrome#NL 🇳🇱 ┇ VLESS-XHTTP-TLS - Pq Hosting Plus S.r.l. ┇ 45.89.110.91
+vless://5241797c-6539-46a9-b0f6-f2bd8f999943@sw.remisooo.com:2083?type=xhttp&security=tls&path=/sw-direct-2&sni=sw.remisooo.com&fp=chrome#NL 🇳🇱 ┇ VLESS-XHTTP-TLS - Pq Hosting Plus S.r.l. ┇ 45.89.110.91
 vless://48802392-206f-44de-85e8-2f5fc88711f7@pl1.alif-proxy.ru:4443?type=tcp&security=reality#PL 🇵🇱 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 195.133.80.217
 vless://4fa99947-1d0a-4b57-a299-3295f9b4143f@pl1.alif-proxy.ru:9443?type=xhttp&security=reality&path=/alifx&sni=pl1.alif-proxy.ru&fp=chrome&pbk=4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8&sid=3bb8ad98a8920ec7#PL 🇵🇱 ┇ VLESS-XHTTP-RLT - Pq Hosting Plus S.r.l. ┇ 195.133.80.217
 vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@138.124.184.223:443?type=tcp&security=reality&fp=chrome&flow=xtls-rprx-vision&pbk=ft4XJOsmwyg-ms0sg9h_mcln3Gdf3_w6t9jc3rq2NmU&sid=1f78c2e45a11250b#US 🇺🇸 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 138.124.184.223

@@ -1,2 +1,2 @@
-vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@136.148.83.158:54813?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Jisc Services Limited ┇ 136.148.83.158
 vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?type=xhttp&security=tls&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&sni=es1.efv.me&fp=chrome#GB 🇬🇧 ┇ VLESS-XHTTP-TLS - Jisc Services Limited ┇ 157.228.69.151
+vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@136.148.83.158:54813?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - Jisc Services Limited ┇ 136.148.83.158

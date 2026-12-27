@@ -1,0 +1,2 @@
+vless://148afc52-9930-4525-94e8-0898907a55be@dl.tak2.uploadeliasiran02.ir:8443?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Sefroyek Pardaz Engineering PJSC ┇ 195.211.47.232
+vless://148afc52-9930-4525-94e8-0898907a55be@dl.tak3.uploadeliasiran01.ir:8443?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Sefroyek Pardaz Engineering PJSC ┇ 185.112.151.158

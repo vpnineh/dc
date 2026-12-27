@@ -1,0 +1,4 @@
+vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@138.124.78.116:8445?type=xhttp&security=reality&sni=fra.crovani.com&fp=chrome&pbk=00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo#FR 🇫🇷 ┇ VLESS-XHTTP-RLT - Aeza International Ltd ┇ 138.124.78.116
+vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 89.208.113.16
+vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@138.124.78.116:443?type=xhttp&security=reality&sni=138.124.78.116&fp=chrome&pbk=OhQq-WITYawGEDsNMCJRKyEtJSydJQwu17_uicW5D0c&sid=789c12ff18bc7991#FR 🇫🇷 ┇ VLESS-XHTTP-RLT - Aeza International Ltd ┇ 138.124.78.116
+vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?type=ws&security=none&path=/v1#RU 🇷🇺 ┇ VLESS-WS-NTLS - Aeza International Ltd ┇ 194.26.229.207

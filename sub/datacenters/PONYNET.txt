@@ -1,1 +1,1 @@
-vless://9b5d497d-06fd-4a0a-b4de-650d1a21e384@209.141.46.247:8443?type=ws&security=none&path=/#US 🇺🇸 ┇ VLESS-WS-NTLS - PONYNET ┇ 209.141.46.247
+vless://073ae8ca-120b-47d1-b3e7-711f262511d0@omsk.forno-pizza.online:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - PONYNET ┇ 45.61.180.26

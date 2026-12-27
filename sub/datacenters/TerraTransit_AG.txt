@@ -1,0 +1,2 @@
+vless://daf91440-8b30-47a7-ad91-05d7a80caca2@v2b.irfast.isroot.in:22280?type=tcp&security=tls&fp=chrome#DE 🇩🇪 ┇ VLESS-TCP-TLS - TerraTransit AG ┇ 185.252.148.129
+vless://daf91440-8b30-47a7-ad91-05d7a80caca2@v2b.irfast.isroot.in:54127?type=tcp&security=tls&fp=chrome#DE 🇩🇪 ┇ VLESS-TCP-TLS - TerraTransit AG ┇ 185.252.148.129

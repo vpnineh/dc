@@ -1,2 +1,2 @@
+vless://073ae8ca-120b-47d1-b3e7-711f262511d0@voronezh.forno-pizza.online:443?type=tcp&security=reality#HR 🇭🇷 ┇ VLESS-TCP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.49
 vless://6b6611f8-dab3-4c06-957e-3a40527ae3e3@nd2.efv.me:443?type=grpc&security=tls&sni=nd2.efv.me&fp=chrome#RU 🇷🇺 ┇ VLESS-GRPC-TLS - Global Connectivity Solutions Llp ┇ 147.45.221.75
-vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?type=tcp&security=reality#TR 🇹🇷 ┇ VLESS-TCP-RLT - Global Connectivity Solutions Llp ┇ 62.133.63.185

@@ -1,1 +1,0 @@
-vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - NTT-DATA-2914 ┇ 130.94.57.31

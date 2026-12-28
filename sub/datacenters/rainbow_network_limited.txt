@@ -1,0 +1,1 @@
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2089?type=tcp&security=none#JP 🇯🇵 ┇ VLESS-TCP-NTLS - rainbow network limited ┇ 116.206.95.179

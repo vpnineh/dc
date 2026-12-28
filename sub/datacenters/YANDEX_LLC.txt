@@ -1,0 +1,1 @@
+vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?type=tcp&security=reality&sni=ya.ru&fp=chrome&flow=xtls-rprx-vision&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI#RU 🇷🇺 ┇ VLESS-TCP-RLT - YANDEX LLC ┇ 138.16.185.27

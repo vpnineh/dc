@@ -1,1 +1,1 @@
-vless://fb90e58f-ef02-40aa-b5ec-8faab2333ffb@91.108.145.231:26131?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Rayaneh Gostar Farzanegan Ahwaz Company LTD. ┇ 91.108.145.231
+vless://f44f4913-6a83-487c-a643-039a46edad68@91.108.145.231:26131?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Rayaneh Gostar Farzanegan Ahwaz Company LTD. ┇ 91.108.145.231

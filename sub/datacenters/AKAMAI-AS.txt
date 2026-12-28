@@ -1,0 +1,2 @@
+vless://4afb90bf-2c5a-4268-8860-84b4b071655d@201.8.87.57:8443?type=tcp&security=reality&sni=www.ardmediathek.de&fp=chrome&flow=xtls-rprx-vision&pbk=4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg&sid=df130cd835587313#IE 🇮🇪 ┇ VLESS-TCP-RLT - AKAMAI-AS ┇ 201.8.87.57
+vless://4afb90bf-2c5a-4268-8860-84b4b071655d@45.66.160.9:8443?type=tcp&security=reality&sni=www.ardmediathek.de&fp=chrome&flow=xtls-rprx-vision&pbk=4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg&sid=df130cd835587313#IE 🇮🇪 ┇ VLESS-TCP-RLT - AKAMAI-AS ┇ 45.66.160.9

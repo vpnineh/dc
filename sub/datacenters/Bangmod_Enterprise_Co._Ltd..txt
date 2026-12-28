@@ -1,0 +1,1 @@
+vless://b44f9be6-c8e0-4cc9-8d5e-b63976d16e22@103.27.202.82:443?type=tcp&security=reality#TH 🇹🇭 ┇ VLESS-TCP-RLT - Bangmod Enterprise Co., Ltd. ┇ 103.27.202.82

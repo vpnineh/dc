@@ -1,2 +1,1 @@
-vless://148afc52-9930-4525-94e8-0898907a55be@dl.tak3.uploadeliasiran01.ir:8443?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&sid=39b301abbc615e74#US 🇺🇸 ┇ VLESS-TCP-RLT - GOOGLE ┇ 185.112.151.158
 vless://31e19abc-cfda-4368-a80a-ea3429559668@31.76.27.151:8443?type=tcp&security=reality&sni=play.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=fzaq3JkJ6ULM9l1hlzzUFylSiUEmhMJTCIPujyF4_jY&sid=4c127fd284c9fc#US 🇺🇸 ┇ VLESS-TCP-RLT - GOOGLE ┇ 31.76.27.151

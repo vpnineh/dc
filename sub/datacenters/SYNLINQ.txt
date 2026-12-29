@@ -1,1 +1,1 @@
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@185.132.55.139:443?type=xhttp&security=tls&path=/api/v4/media/session/poll&sni=185.132.55.139#TR 🇹🇷 ┇ VLESS-XHTTP-TLS - SYNLINQ ┇ 185.132.55.139
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@185.132.55.139:443?type=tcp&security=none#TR 🇹🇷 ┇ VLESS-TCP-NTLS - SYNLINQ ┇ 185.132.55.139

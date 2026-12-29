@@ -1,5 +1,4 @@
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.129.48
-vless://79704a6d-2e0d-401e-b059-023b408c2acf@144.31.172.121:11443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.172.121
+vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@cf.0sm.com:443?type=ws&security=tls&path=/cf63446e-vl&sni=vps.181110.xyz&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - ADCIL-ASN-01 ┇ 104.21.7.133
 vless://897e2fa3-8ae2-4045-8205-ac78f2724bfc@144.31.172.156:11443?type=tcp&security=reality&sni=144.31.172.156&fp=chrome&flow=xtls-rprx-vision&pbk=dyd19ZSK84UFSx-THm9IvkIieJeES9NI4AZFpoPoLi4&sid=48a3c2d1caec66cf#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.172.156
-vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@cf.0sm.com:443?type=ws&security=tls&path=/cf63446e-vl&sni=vps.181110.xyz&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - ADCIL-ASN-01 ┇ 172.67.187.145
+vless://79704a6d-2e0d-401e-b059-023b408c2acf@144.31.172.121:11443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - ADCIL-ASN-01 ┇ 144.31.172.121
 vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?type=tcp&security=tls#US 🇺🇸 ┇ VLESS-TCP-TLS - ADCIL-ASN-01 ┇ 144.31.235.60

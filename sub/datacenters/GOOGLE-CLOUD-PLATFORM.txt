@@ -1,1 +1,0 @@
-vless://153900df-5824-4b55-98c4-418c5baea523@199.232.78.159:443?type=ws&security=tls&sni=firefox.com#US 🇺🇸 ┇ VLESS-WS-TLS - GOOGLE-CLOUD-PLATFORM ┇ 199.232.78.159

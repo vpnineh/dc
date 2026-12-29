@@ -1,2 +1,1 @@
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEZhbmF2YXJhbiBNZWhyIFZhdGFuIFRlaHJhbiBTZXJ2ZXIgR3JvdXAgTExDIFx1MjUwNyAzNy4yMDIuMjI2Ljk5IiwiYWRkIjoiZGFzaGJvYXJkLm5peG9udGhvc3QudG9wIiwicG9ydCI6NDEwNDIsImlkIjoiZTIyMDdjMDctMTVmOC00Y2FmLTkwN2ItM2JmZGY0NWExMTVlIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
-vless://9a758f20-c54e-4c59-af29-a870cc2b9e3f@sh.pasmazy1.ir:5969?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanavaran Mehr Vatan Tehran Server Group LLC ┇ 37.202.242.184

@@ -1,0 +1,1 @@
+vless://b107fb05-7549-5480-9943-c5b29a2ba4a5@138.16.185.27:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - BROWN ┇ 138.16.185.27

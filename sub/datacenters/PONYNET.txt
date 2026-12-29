@@ -1,1 +1,1 @@
-vless://073ae8ca-120b-47d1-b3e7-711f262511d0@omsk.forno-pizza.online:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - PONYNET ┇ 45.61.180.26
+vless://073ae8ca-120b-47d1-b3e7-711f262511d0@omsk.forno-pizza.online:443?type=tcp&security=reality&sni=omsk.forno-pizza.online&fp=chrome&flow=xtls-rprx-vision&pbk=rVkRX1g5AoJk0DlZqDWLVZnSdHQk8t969l3ROqqIbWQ&sid=f3163765d37a3f15#US 🇺🇸 ┇ VLESS-TCP-RLT - PONYNET ┇ 45.61.180.26

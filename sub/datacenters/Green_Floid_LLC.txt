@@ -1,3 +1,4 @@
 vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?type=tcp&security=none#LV 🇱🇻 ┇ VLESS-TCP-NTLS - Green Floid LLC ┇ 195.123.208.230
+vless://6688df19-344d-43a4-a88e-74818287e3d2@195.123.217.226:443?type=tcp&security=none#NL 🇳🇱 ┇ VLESS-TCP-NTLS - Green Floid LLC ┇ 195.123.217.226
 vless://f129b529-b45c-4c42-887f-9c311e157b5d@46.28.69.209:443?type=tcp&security=reality#UA 🇺🇦 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 46.28.69.209
 vless://4bd9a50d-204f-4df6-a8a8-120f4c4d0e61@195.123.240.202:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 195.123.240.202

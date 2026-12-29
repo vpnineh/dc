@@ -1,2 +1,2 @@
-vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?type=grpc&security=reality&sni=87.242.95.122&fp=chrome&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08#RU 🇷🇺 ┇ VLESS-GRPC-RLT - Cloud.ru ┇ 87.242.95.122
 vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@176.108.250.31:443?type=tcp&security=reality&sni=176.108.250.31&fp=chrome&flow=xtls-rprx-vision&pbk=1Isof-hWi0MmqjIFa9_K-en3E-jH22vQcAFz9b6WoQc&sid=61ec7701943fad57#RU 🇷🇺 ┇ VLESS-TCP-RLT - Cloud.ru ┇ 176.108.250.31
+vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?type=grpc&security=reality&sni=87.242.95.122&fp=chrome&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08#RU 🇷🇺 ┇ VLESS-GRPC-RLT - Cloud.ru ┇ 87.242.95.122

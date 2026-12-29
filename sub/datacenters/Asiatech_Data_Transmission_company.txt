@@ -1,3 +1,2 @@
 vless://5185fcad-cc95-4b7e-8691-fe4136a07878@itssafe.ir:443?type=tcp&security=none&path=/#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.45
 vless://1d908702-d0ad-45a2-b18e-b58adaa6ec79@fstg.apziin.ir:8014?type=xhttp&security=none&path=/?Telegram---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud//#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.164
-vless://b189c5ca-b435-49b7-b0f7-d5bd01753da0@fsst.zfastpro.ir:8012?type=xhttp&security=none&path=/?Telegram---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud//#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.177

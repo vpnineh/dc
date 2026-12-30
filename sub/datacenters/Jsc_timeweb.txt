@@ -1,0 +1,1 @@
+vless://06285b43-b428-4512-9e49-715154406d4a@anycast-download.msemse.ru:9443?type=tcp&security=reality&path=/&sni=anycast-download.msemse.ru&fp=chrome&flow=xtls-rprx-vision&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3#RU 🇷🇺 ┇ VLESS-TCP-RLT - Jsc timeweb ┇ 109.73.196.38

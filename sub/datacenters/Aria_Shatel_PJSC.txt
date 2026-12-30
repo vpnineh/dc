@@ -1,6 +1,7 @@
-vless://4b73079a-d10a-4b6e-e358-d10e1435ca73@server1.sub-rock.ir:1370?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Aria Shatel PJSC ┇ 94.183.166.46
-vless://8706c62e-bde2-4293-a0aa-ecbd04f2f690@fsst.zfastpro.ir:8012?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Aria Shatel PJSC ┇ 94.183.194.167
-vless://68c56597-cd1d-4092-9bed-abc1f19ba468@mkmeqv029e.carthor.ir:6540?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Aria Shatel PJSC ┇ 94.183.154.239
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFyaWEgU2hhdGVsIFBKU0MgXHUyNTA3IDk0LjE4My4xNTMuODkiLCJhZGQiOiJzdzQudGh1Z2lwaW5nLmNvbSIsInBvcnQiOjQ0MywiaWQiOiJmZmE3YjJlZi1mZmZlLTQ2NDMtYjY3Yy1mOWZiOWZhNjU3NjYiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFyaWEgU2hhdGVsIFBKU0MgXHUyNTA3IDk0LjE4My4xNTQuMjM1IiwiYWRkIjoiOTQuMTgzLjE1NC4yMzUiLCJwb3J0IjozNDU2LCJpZCI6IjAxZWJlZTQ1LTMyMDQtNDBiYS1iNmM2LTVkNjQxMTQ3OTczNyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
+vless://8706c62e-bde2-4293-a0aa-ecbd04f2f690@fsst.zfastpro.ir:8012?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Aria Shatel PJSC ┇ 94.183.194.167
+vless://68c56597-cd1d-4092-9bed-abc1f19ba468@mkmeqv029e.carthor.ir:6540?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Aria Shatel PJSC ┇ 94.183.154.239
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFyaWEgU2hhdGVsIFBKU0MgXHUyNTA3IDk0LjE4My4xOTQuMTI5IiwiYWRkIjoiaXIuc2FuaWNoLmxvYy5jYyIsInBvcnQiOjI1ODMzLCJpZCI6IjM4YzVmN2ExLWM4YmYtNDIzZi1iODE3LWVmYjliNGY2NTE4MCIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii9nb29nbGUuY29tIn0
+vless://4b73079a-d10a-4b6e-e358-d10e1435ca73@server1.sub-rock.ir:1370?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Aria Shatel PJSC ┇ 94.183.166.46
 vless://5e7ecc47-e424-4653-876e-c7515a2c82b4@94.183.209.43:443?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Aria Shatel PJSC ┇ 94.183.209.43

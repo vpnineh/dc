@@ -1,0 +1,1 @@
+vless://ec1ad754-4ac8-4ed2-af70-2994fa95b1ea@amer.4x0.ir:443?type=tcp&security=tls&sni=amer.4x0.ir&fp=chrome#US 🇺🇸 ┇ VLESS-TCP-TLS - SERVER-MANIA ┇ 195.184.233.93

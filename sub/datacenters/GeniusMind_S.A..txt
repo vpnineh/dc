@@ -1,4 +1,4 @@
-vless://05ed7bd3-7331-4b77-93c3-2d32eb521a8a@ir.tun.t.godnet20.ir:2087?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - GeniusMind S.A. ┇ 62.60.144.55
-vless://a8d41546-37ba-4be7-b466-a6b4075650ca@dubai.napsternetx.ir:1008?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.105
-vless://f8009eb1-9edf-4190-9678-f5a8740e7c0e@dash1.tsteam99.top:5010?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.219.208
+vless://e9e5e3e4-13e3-48a4-81ca-712d8d6420a3@dubai.napsternetx.ir:1008?type=xhttp&security=none&path=/assets#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.105
 vless://a8d41546-37ba-4be7-b466-a6b4075650ca@04--gr.napsternetx.ir:999?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.147.102
+vless://05ed7bd3-7331-4b77-93c3-2d32eb521a8a@ir.tun.t.godnet20.ir:2087?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - GeniusMind S.A. ┇ 62.60.144.55
+vless://f8009eb1-9edf-4190-9678-f5a8740e7c0e@dash1.tsteam99.top:5010?type=xhttp&security=none&path=/#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - GeniusMind S.A. ┇ 62.60.219.208

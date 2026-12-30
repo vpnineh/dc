@@ -1,1 +1,0 @@
-vless://c9f0caa1-6365-41ee-a326-d04386bd7190@6708d19d9f.xorvia.ir:2098?type=tcp&security=none#IE 🇮🇪 ┇ VLESS-TCP-NTLS - BT Communications Ireland Limited ┇ 78.18.42.55

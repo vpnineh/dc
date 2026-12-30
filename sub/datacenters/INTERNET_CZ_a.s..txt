@@ -1,1 +1,0 @@
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?type=tcp&security=tls&sni=arubcheck2.footballfantasyforum.com&fp=chrome#CZ 🇨🇿 ┇ VLESS-TCP-TLS - INTERNET CZ, a.s. ┇ 81.2.237.88

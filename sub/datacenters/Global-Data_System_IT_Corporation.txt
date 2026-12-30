@@ -1,1 +1,0 @@
-vless://6ba9547a-855b-4f37-932a-91b965ddb224@fast.jexmuk.ir:37291?type=tcp&security=none#SC 🇸🇨 ┇ VLESS-TCP-NTLS - Global-Data System IT Corporation ┇ 86.54.42.137

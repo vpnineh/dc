@@ -1,1 +1,0 @@
-vless://41a66483-d351-4427-a232-5e180a08de10@ipviip.kingmna.com:2083?type=tcp&security=tls&path=/#NZ 🇳🇿 ┇ VLESS-TCP-TLS - Ministry of Education ┇ 202.37.33.80

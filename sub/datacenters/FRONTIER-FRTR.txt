@@ -1,0 +1,1 @@
+vless://f10742d5-8660-44aa-a5db-2074c03be851@edge.dzen-se-1.com:443?type=tcp&security=reality&sni=edge.dzen-se-1.com&fp=firefox&flow=xtls-rprx-vision&pbk=9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg&sid=19aa22f681923dc8#US 🇺🇸 ┇ VLESS-TCP-RLT - FRONTIER-FRTR ┇ 194.154.31.158

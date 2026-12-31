@@ -1,2 +1,0 @@
-vless://095d1103-e60e-47d5-ab99-72b28cb1b8b2@panel.jexmuk.ir:11101?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - PacketHub S.A. ┇ 176.97.209.136
-vless://095d1103-e60e-47d5-ab99-72b28cb1b8b2@fast.jexmuk.ir:30224?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - PacketHub S.A. ┇ 176.97.209.136

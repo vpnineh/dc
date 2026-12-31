@@ -1,0 +1,1 @@
+vless://b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5@217.12.194.217:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - Green Floid LLC ┇ 217.12.194.217

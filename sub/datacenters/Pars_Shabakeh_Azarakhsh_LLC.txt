@@ -1,1 +1,1 @@
-vless://d811c445-9b21-40cc-9d35-41d2fd7c25c0@v2kingshop.cfd:443?type=xhttp&security=tls&path=/stream&sni=v2kingshop.cfd#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Pars Shabakeh Azarakhsh LLC ┇ 87.107.104.251
+vless://0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78@v2kingshop.cfd:443?type=xhttp&security=tls&path=/stream&sni=v2kingshop.cfd#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Pars Shabakeh Azarakhsh LLC ┇ 87.107.104.251

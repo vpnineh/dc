@@ -1,0 +1,1 @@
+vless://a9604957-abf4-477a-8fa9-626e56b42713@149.104.109.145:443?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - BEDGE-CO-LIMITED ┇ 149.104.109.145

@@ -1,2 +1,5 @@
+vless://2a2d47bf-5a18-4341-b264-d544a5ef299f@zeromon.site:8080?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 178.239.155.53
+vless://2a2d47bf-5a18-4341-b264-d544a5ef299f@zeromon.site:8443?type=tcp&security=reality#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 178.239.155.53
+vless://2a2d47bf-5a18-4341-b264-d544a5ef299f@zeromon.site:2087?type=tcp&security=reality&sni=myket.ir&fp=chrome&pbk=t-9ulxo5Mrbkztnp2B5prIAlMl7omMg_PUgsSlN4Vlo&sid=210f97958ab1#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 178.239.155.53
 vless://1d908702-d0ad-45a2-b18e-b58adaa6ec79@fstg.apziin.ir:8014?type=xhttp&security=none&path=/?Telegram---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud//#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asiatech Data Transmission company ┇ 178.239.155.164
 vless://5185fcad-cc95-4b7e-8691-fe4136a07878@atrkhan.ir:443?type=ws&security=tls&path=/&sni=atrkhan.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Asiatech Data Transmission company ┇ 178.239.155.47

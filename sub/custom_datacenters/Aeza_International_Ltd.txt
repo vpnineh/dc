@@ -1,6 +1,4 @@
-vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@138.124.78.116:8444?type=grpc&security=reality&sni=ger.crovani.com&fp=firefox&pbk=00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo&sid=d49c146bda2b5eb1#DE 🇩🇪 ┇ VLESS-GRPC-RLT - Aeza International Ltd ┇ 138.124.78.116
 vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?type=tcp&security=none#FR 🇫🇷 ┇ VLESS-TCP-NTLS - Aeza International Ltd ┇ 89.208.113.16
-vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@138.124.78.116:443?type=xhttp&security=reality&path=/a664e4bc59299ff73a51&sni=138.124.78.116&fp=firefox&pbk=OhQq-WITYawGEDsNMCJRKyEtJSydJQwu17_uicW5D0c&sid=789c12ff18bc7991#FR 🇫🇷 ┇ VLESS-XHTTP-RLT - Aeza International Ltd ┇ 138.124.78.116
 vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?type=ws&security=none&path=/v1#RU 🇷🇺 ┇ VLESS-WS-NTLS - Aeza International Ltd ┇ 194.26.229.207
 vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?type=ws&security=none&path=/v1#RU 🇷🇺 ┇ VLESS-WS-NTLS - Aeza International Ltd ┇ 194.26.229.207
 vless://9825355a-0ede-4a70-a85d-fbede272ff38@150.241.73.113:4443?type=tcp&security=reality&path=/api/v3/telemetry/batch#SE 🇸🇪 ┇ VLESS-TCP-RLT - Aeza International Ltd ┇ 150.241.73.113

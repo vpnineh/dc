@@ -1,1 +1,1 @@
-vless://a952162e-4cff-4488-b3bf-e3aac7f0ed85@tv2.samesung.tr:9002?type=tcp&security=reality&path=/&sni=aparat.com&fp=chrome&pbk=mdYq5I79AzVGLyAm4Nt0oHQIB70mHri_ooGbSDFa0yI&sid=64cc8a0c49577930#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fannavaran-e Idea Pardaz-e Saba PJSC ┇ 62.60.144.93
+vless://9f56c3c6-b6e6-42b7-9f0a-e6603948e09f@tv2.samesung.tr:9002?type=tcp&security=reality&path=/&sni=aparat.com&fp=chrome&pbk=mdYq5I79AzVGLyAm4Nt0oHQIB70mHri_ooGbSDFa0yI&sid=64cc8a0c49577930#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fannavaran-e Idea Pardaz-e Saba PJSC ┇ 62.60.144.93

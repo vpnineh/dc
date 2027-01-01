@@ -1,1 +1,1 @@
-vless://b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4@vip.black-tuunel.shop:443?type=ws&security=tls&path=/Black-tunnel&sni=vip.black-tuunel.shop&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Web Dadeh Paydar Co (Ltd) ┇ 46.29.34.55
+vless://4962e9d9-2075-4da7-b948-a3f0604a4812@tiger.digiteelx.shop:45853?type=ws&security=none&path=/web/app#IR 🇮🇷 ┇ VLESS-WS-NTLS - Web Dadeh Paydar Co (Ltd) ┇ 185.94.180.120

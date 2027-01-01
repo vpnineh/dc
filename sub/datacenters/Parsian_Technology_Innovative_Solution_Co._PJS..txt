@@ -1,1 +1,1 @@
-vless://224b6f1d-e37b-4c84-81ff-b7aac516e00b@194.39.254.187:26139?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Parsian Technology Innovative Solution Co., PJS. ┇ 194.39.254.187
+vless://0eaabfe5-40ca-4caa-88e6-74cf60149d8a@194.39.254.187:26139?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Parsian Technology Innovative Solution Co., PJS. ┇ 194.39.254.187

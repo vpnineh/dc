@@ -1,1 +1,1 @@
-vless://db9ce128-9c79-44e0-ab45-08b555e28d45@us.crystalvpn.info:443?type=tcp&security=tls&sni=us.crystalvpn.info&fp=chrome&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - HOSTKEY-USA ┇ 139.60.162.192
+vless://db9ce128-9c79-44e0-ab45-08b555e28d45@us.crystalvpn.info:443?type=tcp&security=tls&sni=us.crystalvpn.info&fp=firefox&flow=xtls-rprx-vision#US 🇺🇸 ┇ VLESS-TCP-TLS - HOSTKEY-USA ┇ 139.60.162.192

@@ -1,2 +1,1 @@
-vless://41a66483-d351-4427-a232-5e180a08de10@cnm.gafegep.ir:2083?type=tcp&security=tls&path=/#GB 🇬🇧 ┇ VLESS-TCP-TLS - APPLIEDUK-CLOUD-04 ┇ 217.163.76.206
-vless://41a66483-d351-4427-a232-5e180a08de10@ipviip.kingmna.com:2083?type=tcp&security=tls&path=/#GB 🇬🇧 ┇ VLESS-TCP-TLS - APPLIEDUK-CLOUD-04 ┇ 217.163.76.13
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@cnm.gafegep.ir:2083?type=tcp&security=none#GB 🇬🇧 ┇ VLESS-TCP-NTLS - APPLIEDUK-CLOUD-04 ┇ 217.163.76.206

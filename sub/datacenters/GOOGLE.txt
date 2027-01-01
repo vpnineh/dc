@@ -1,1 +1,2 @@
-vless://9ca7c028-2fe7-456e-bb13-e7043bdf299e@zibanabz.jonsonvip.ir:3939?type=tcp&security=reality&sni=ai.android&fp=chrome&flow=xtls-rprx-vision&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2#US 🇺🇸 ┇ VLESS-TCP-RLT - GOOGLE ┇ 153.76.112.126
+vless://28148d85-ca5a-4068-b3f4-25300ef37f7a@zibanabz.jonsonvip.ir:3939?type=tcp&security=reality&sni=ai.android&fp=chrome&flow=xtls-rprx-vision&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2#US 🇺🇸 ┇ VLESS-TCP-RLT - GOOGLE ┇ 153.76.112.126
+vless://44cc6934-2633-43f6-b9e8-7f5fe73b299c@p1real5.greewebservices.ir:1270?type=tcp&security=reality&sni=play.googleapis.com&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&sid=9b60d3#US 🇺🇸 ┇ VLESS-TCP-RLT - GOOGLE ┇ 131.123.41.168

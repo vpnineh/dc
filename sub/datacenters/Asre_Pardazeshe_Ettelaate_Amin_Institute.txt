@@ -1,2 +1,0 @@
-vless://a4323164-f641-40fb-aaf2-7d2660ae6540@217.198.190.121:1500?type=xhttp&security=none&path=/7890#IR 🇮🇷 ┇ VLESS-XHTTP-NTLS - Asre Pardazeshe Ettelaate Amin Institute ┇ 217.198.190.121
-vless://8b9ba800-3689-4361-80f3-ce1cecdaef04@ud-hel3.honeycdn.org:8443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asre Pardazeshe Ettelaate Amin Institute ┇ 89.42.137.142

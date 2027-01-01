@@ -1,1 +1,2 @@
 vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?type=tcp&security=none#AE 🇦🇪 ┇ VLESS-TCP-NTLS - NTT-DATA-2914 ┇ 31.57.24.177
+vless://0a03ba9d-35c4-4d3e-9f8f-a26200c1763d@de2.hys.braidx.tech:443?type=tcp&security=reality&sni=de2.hys.braidx.tech&fp=chrome&flow=xtls-rprx-vision&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&sid=abcded1950c35dcc#GB 🇬🇧 ┇ VLESS-TCP-RLT - NTT-DATA-2914 ┇ 31.58.213.138

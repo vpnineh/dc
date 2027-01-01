@@ -1,1 +1,1 @@
-vless://8916ace0-484e-499d-bbbd-7d68e72e3f23@p2real4.greewebservices.ir:1340?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - KENT-STATE ┇ 131.123.41.85
+vless://8916ace0-484e-499d-bbbd-7d68e72e3f23@p2real4.greewebservices.ir:1340?type=tcp&security=reality#US 🇺🇸 ┇ VLESS-TCP-RLT - KENT-STATE ┇ 131.123.35.108

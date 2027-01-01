@@ -1,2 +1,1 @@
 vless://f911cfc2-32e6-4f34-87b6-31e3d4165d42@dl6.cacatoo.ir:443?type=tcp&security=tls&sni=dl6.cacatoo.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-TCP-TLS - Web Dadeh Paydar Co (Ltd) ┇ 185.241.204.95
-vless://4962e9d9-2075-4da7-b948-a3f0604a4812@tiger.digiteelx.shop:45853?type=ws&security=none&path=/web/app#IR 🇮🇷 ┇ VLESS-WS-NTLS - Web Dadeh Paydar Co (Ltd) ┇ 185.94.180.120

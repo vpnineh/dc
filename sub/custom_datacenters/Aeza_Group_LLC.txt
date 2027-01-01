@@ -1,0 +1,1 @@
+vless://ddf5c7b1-5730-4f9c-996b-e63fcf0a6276@binder.kedrnet-02.ru:443?type=tcp&security=reality&sni=binder.kedrnet-02.ru&fp=firefox&pbk=mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc&sid=d472c32579e666bd#RU 🇷🇺 ┇ VLESS-TCP-RLT - Aeza Group LLC ┇ 194.113.106.214

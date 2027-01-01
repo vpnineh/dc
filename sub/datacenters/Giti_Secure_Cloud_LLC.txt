@@ -1,3 +1,0 @@
-vless://92e876ad-c31b-4ba3-2c1b-2a09c8b1e25e@a10.wufdov.ir:2087?type=xhttp&security=tls&path=/BetForward&sni=a10.wufdov.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Giti Secure Cloud LLC ┇ 212.80.9.135
-vless://f8a8b40d-a714-43bf-022a-8b3e3ff2e642@s2.zynetraq.ir:2087?type=xhttp&security=tls&path=/BetForward&sni=s2.zynetraq.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Giti Secure Cloud LLC ┇ 212.80.9.145
-vless://f5616c20-1239-44f2-548d-11c2626f73e5@a7.memqexa.ir:2087?type=xhttp&security=tls&path=/BetForward&sni=a7.memqexa.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Giti Secure Cloud LLC ┇ 212.80.9.156

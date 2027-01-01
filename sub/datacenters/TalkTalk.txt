@@ -1,0 +1,1 @@
+vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?type=tcp&security=none&path=/api/v2/stream?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#GB 🇬🇧 ┇ VLESS-TCP-NTLS - TalkTalk ┇ 80.47.13.5

@@ -1,1 +1,1 @@
-vless://338011f0-0a05-4fba-8445-ad3c2b3674e8@defender2.polyhydroxy.com:2096?type=ws&security=tls&path=/heavy&sni=defender2.polyhydroxy.com&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Ertebatat Sabet Parsian Co. PJS ┇ 93.126.10.197
+vless://4cbba820-1675-43ee-b904-bcbf5bd3b323@script2.polyhydroxy.com:2096?type=ws&security=tls&path=/heavy&sni=script2.polyhydroxy.com&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Ertebatat Sabet Parsian Co. PJS ┇ 93.126.10.204

@@ -1,1 +1,0 @@
-vless://150e9af2-bb0d-4bc3-8648-e96bb86bb4eb@gr.speedtestfile.tr:8443?type=ws&security=tls&path=/ws&sni=204.11.2.195&fp=chrome#DE 🇩🇪 ┇ VLESS-WS-TLS - Papadakis IT ┇ 204.11.2.195

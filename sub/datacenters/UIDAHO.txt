@@ -1,1 +1,0 @@
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@block.krepmet.top:443?type=tcp&security=reality&sni=block.krepmet.top&fp=chrome&flow=xtls-rprx-vision&pbk=FGDVlNhlAGe-8yl6-FVWU3JaCCfrY_vDf9_xPw3fZko&sid=ac6f288050e71e92#US 🇺🇸 ┇ VLESS-TCP-RLT - UIDAHO ┇ 129.101.109.230

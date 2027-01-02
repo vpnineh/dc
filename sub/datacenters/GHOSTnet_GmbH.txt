@@ -1,0 +1,2 @@
+vless://81dfbb87-8a0a-4e72-b071-c0a30f63bc99@www.fervian.ir:443?type=tcp&security=none#DE 🇩🇪 ┇ VLESS-TCP-NTLS - GHOSTnet GmbH ┇ 94.249.184.50
+vless://81dfbb87-8a0a-4e72-b071-c0a30f63bc99@ww.fervian.ir:443?type=xhttp&security=none&path=/قیمت-دلار#DE 🇩🇪 ┇ VLESS-XHTTP-NTLS - GHOSTnet GmbH ┇ 5.175.138.129

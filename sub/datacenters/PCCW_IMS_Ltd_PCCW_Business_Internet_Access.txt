@@ -1,1 +1,1 @@
-vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?type=ws&security=none&path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#HK 🇭🇰 ┇ VLESS-WS-NTLS - PCCW IMS Ltd PCCW Business Internet Access ┇ 202.85.53.7
+vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?type=ws&security=none&path=/?ed#HK 🇭🇰 ┇ VLESS-WS-NTLS - PCCW IMS Ltd PCCW Business Internet Access ┇ 202.85.53.7
